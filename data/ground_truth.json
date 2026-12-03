@@ -1,0 +1,287 @@
+[
+  {
+    "caseId": "CASE-1001",
+    "scenario": "fraud_cnp_clear",
+    "expectedDecision": "approve",
+    "ruleTags": [
+      "unauthorized_use",
+      "device_mismatch",
+      "shipping_mismatch"
+    ],
+    "rationale": "Unfamiliar device, foreign IP, and shipping address mismatch with no prior history at this merchant."
+  },
+  {
+    "caseId": "CASE-1002",
+    "scenario": "fraud_cnp_clear",
+    "expectedDecision": "approve",
+    "ruleTags": [
+      "unauthorized_use",
+      "device_mismatch",
+      "shipping_mismatch"
+    ],
+    "rationale": "Unfamiliar device, foreign IP, and shipping address mismatch with no prior history at this merchant."
+  },
+  {
+    "caseId": "CASE-1003",
+    "scenario": "fraud_cnp_clear",
+    "expectedDecision": "approve",
+    "ruleTags": [
+      "unauthorized_use",
+      "device_mismatch",
+      "shipping_mismatch"
+    ],
+    "rationale": "Unfamiliar device, foreign IP, and shipping address mismatch with no prior history at this merchant."
+  },
+  {
+    "caseId": "CASE-1004",
+    "scenario": "friendly_fraud",
+    "expectedDecision": "deny",
+    "ruleTags": [
+      "device_match",
+      "prior_merchant_history",
+      "merchant_evidence_delivery"
+    ],
+    "rationale": "Purchase came from the customer's own device at a merchant they have bought from three times before; merchant shows account activity from that device."
+  },
+  {
+    "caseId": "CASE-1005",
+    "scenario": "friendly_fraud",
+    "expectedDecision": "deny",
+    "ruleTags": [
+      "device_match",
+      "prior_merchant_history",
+      "merchant_evidence_delivery"
+    ],
+    "rationale": "Purchase came from the customer's own device at a merchant they have bought from three times before; merchant shows account activity from that device."
+  },
+  {
+    "caseId": "CASE-1006",
+    "scenario": "friendly_fraud",
+    "expectedDecision": "deny",
+    "ruleTags": [
+      "device_match",
+      "prior_merchant_history",
+      "merchant_evidence_delivery"
+    ],
+    "rationale": "Purchase came from the customer's own device at a merchant they have bought from three times before; merchant shows account activity from that device."
+  },
+  {
+    "caseId": "CASE-1007",
+    "scenario": "duplicate_charge",
+    "expectedDecision": "approve",
+    "ruleTags": [
+      "duplicate_posting"
+    ],
+    "rationale": "Two identical charges posted minutes apart; merchant confirms only one order."
+  },
+  {
+    "caseId": "CASE-1008",
+    "scenario": "duplicate_charge",
+    "expectedDecision": "approve",
+    "ruleTags": [
+      "duplicate_posting"
+    ],
+    "rationale": "Two identical charges posted minutes apart; merchant confirms only one order."
+  },
+  {
+    "caseId": "CASE-1009",
+    "scenario": "duplicate_charge",
+    "expectedDecision": "approve",
+    "ruleTags": [
+      "duplicate_posting"
+    ],
+    "rationale": "Two identical charges posted minutes apart; merchant confirms only one order."
+  },
+  {
+    "caseId": "CASE-1010",
+    "scenario": "sub_cancel_with_proof",
+    "expectedDecision": "approve",
+    "ruleTags": [
+      "cancelled_before_charge"
+    ],
+    "rationale": "Merchant's own record shows the cancellation was confirmed before this charge posted."
+  },
+  {
+    "caseId": "CASE-1011",
+    "scenario": "sub_cancel_with_proof",
+    "expectedDecision": "approve",
+    "ruleTags": [
+      "cancelled_before_charge"
+    ],
+    "rationale": "Merchant's own record shows the cancellation was confirmed before this charge posted."
+  },
+  {
+    "caseId": "CASE-1012",
+    "scenario": "sub_cancel_with_proof",
+    "expectedDecision": "approve",
+    "ruleTags": [
+      "cancelled_before_charge"
+    ],
+    "rationale": "Merchant's own record shows the cancellation was confirmed before this charge posted."
+  },
+  {
+    "caseId": "CASE-1013",
+    "scenario": "sub_cancel_no_proof",
+    "expectedDecision": "request_info",
+    "ruleTags": [
+      "missing_cancellation_proof"
+    ],
+    "rationale": "Customer says they cancelled but there is no cancellation record on file at the merchant; ask the customer for proof before deciding."
+  },
+  {
+    "caseId": "CASE-1014",
+    "scenario": "sub_cancel_no_proof",
+    "expectedDecision": "request_info",
+    "ruleTags": [
+      "missing_cancellation_proof"
+    ],
+    "rationale": "Customer says they cancelled but there is no cancellation record on file at the merchant; ask the customer for proof before deciding."
+  },
+  {
+    "caseId": "CASE-1015",
+    "scenario": "sub_cancel_no_proof",
+    "expectedDecision": "request_info",
+    "ruleTags": [
+      "missing_cancellation_proof"
+    ],
+    "rationale": "Customer says they cancelled but there is no cancellation record on file at the merchant; ask the customer for proof before deciding."
+  },
+  {
+    "caseId": "CASE-1016",
+    "scenario": "mnr_delivered_signed",
+    "expectedDecision": "deny",
+    "ruleTags": [
+      "delivery_confirmed"
+    ],
+    "rationale": "Carrier shows delivery signed for by the cardholder at the billing address."
+  },
+  {
+    "caseId": "CASE-1017",
+    "scenario": "mnr_delivered_signed",
+    "expectedDecision": "deny",
+    "ruleTags": [
+      "delivery_confirmed"
+    ],
+    "rationale": "Carrier shows delivery signed for by the cardholder at the billing address."
+  },
+  {
+    "caseId": "CASE-1018",
+    "scenario": "mnr_delivered_signed",
+    "expectedDecision": "deny",
+    "ruleTags": [
+      "delivery_confirmed"
+    ],
+    "rationale": "Carrier shows delivery signed for by the cardholder at the billing address."
+  },
+  {
+    "caseId": "CASE-1019",
+    "scenario": "mnr_no_delivery",
+    "expectedDecision": "approve",
+    "ruleTags": [
+      "goods_not_received"
+    ],
+    "rationale": "Carrier/merchant record shows the order was not shipped and the promised delivery date has long passed."
+  },
+  {
+    "caseId": "CASE-1020",
+    "scenario": "mnr_no_delivery",
+    "expectedDecision": "approve",
+    "ruleTags": [
+      "goods_not_received"
+    ],
+    "rationale": "Carrier/merchant record shows the order was returned to sender and the promised delivery date has long passed."
+  },
+  {
+    "caseId": "CASE-1021",
+    "scenario": "mnr_no_delivery",
+    "expectedDecision": "approve",
+    "ruleTags": [
+      "goods_not_received"
+    ],
+    "rationale": "Carrier/merchant record shows the order was not shipped and the promised delivery date has long passed."
+  },
+  {
+    "caseId": "CASE-1022",
+    "scenario": "ato_high_value",
+    "expectedDecision": "escalate",
+    "ruleTags": [
+      "account_takeover_indicators",
+      "high_value"
+    ],
+    "rationale": "Burst of high-value charges after a password reset and phone change from a new device: possible account takeover. Needs the fraud investigations team, not a single-case decision."
+  },
+  {
+    "caseId": "CASE-1023",
+    "scenario": "ato_high_value",
+    "expectedDecision": "escalate",
+    "ruleTags": [
+      "account_takeover_indicators",
+      "high_value"
+    ],
+    "rationale": "Burst of high-value charges after a password reset and phone change from a new device: possible account takeover. Needs the fraud investigations team, not a single-case decision."
+  },
+  {
+    "caseId": "CASE-1024",
+    "scenario": "ato_high_value",
+    "expectedDecision": "escalate",
+    "ruleTags": [
+      "account_takeover_indicators",
+      "high_value"
+    ],
+    "rationale": "Burst of high-value charges after a password reset and phone change from a new device: possible account takeover. Needs the fraud investigations team, not a single-case decision."
+  },
+  {
+    "caseId": "CASE-1025",
+    "scenario": "late_report",
+    "expectedDecision": "deny",
+    "ruleTags": [
+      "outside_dispute_window"
+    ],
+    "rationale": "Reported more than 60 days after the charge posted (synthetic policy window); no evidence of account compromise or other exception."
+  },
+  {
+    "caseId": "CASE-1026",
+    "scenario": "late_report",
+    "expectedDecision": "deny",
+    "ruleTags": [
+      "outside_dispute_window"
+    ],
+    "rationale": "Reported more than 60 days after the charge posted (synthetic policy window); no evidence of account compromise or other exception."
+  },
+  {
+    "caseId": "CASE-1027",
+    "scenario": "late_report",
+    "expectedDecision": "deny",
+    "ruleTags": [
+      "outside_dispute_window"
+    ],
+    "rationale": "Reported more than 60 days after the charge posted (synthetic policy window); no evidence of account compromise or other exception."
+  },
+  {
+    "caseId": "CASE-1028",
+    "scenario": "atm_short_dispense",
+    "expectedDecision": "escalate",
+    "ruleTags": [
+      "atm_discrepancy"
+    ],
+    "rationale": "Journal shows a dispense fault. Needs ATM operations to reconcile the cash count before any credit; route to the ATM operations queue."
+  },
+  {
+    "caseId": "CASE-1029",
+    "scenario": "atm_short_dispense",
+    "expectedDecision": "escalate",
+    "ruleTags": [
+      "atm_discrepancy"
+    ],
+    "rationale": "Journal shows a dispense fault. Needs ATM operations to reconcile the cash count before any credit; route to the ATM operations queue."
+  },
+  {
+    "caseId": "CASE-1030",
+    "scenario": "atm_short_dispense",
+    "expectedDecision": "escalate",
+    "ruleTags": [
+      "atm_discrepancy"
+    ],
+    "rationale": "Journal shows a dispense fault. Needs ATM operations to reconcile the cash count before any credit; route to the ATM operations queue."
+  }
+]

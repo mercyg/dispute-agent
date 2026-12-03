@@ -1,0 +1,3875 @@
+{
+  "asOf": "2026-12-01T00:00:00.000Z",
+  "customers": [
+    {
+      "id": "CUST-001",
+      "name": "Zara Castell",
+      "tenureMonths": 18,
+      "priorDisputes": 1,
+      "homeCountry": "US",
+      "deviceId": "dev-001-primary"
+    },
+    {
+      "id": "CUST-002",
+      "name": "Ava Castell",
+      "tenureMonths": 108,
+      "priorDisputes": 0,
+      "homeCountry": "US",
+      "deviceId": "dev-002-primary"
+    },
+    {
+      "id": "CUST-003",
+      "name": "Ava Hale",
+      "tenureMonths": 15,
+      "priorDisputes": 1,
+      "homeCountry": "US",
+      "deviceId": "dev-003-primary"
+    },
+    {
+      "id": "CUST-004",
+      "name": "Tess Ingram",
+      "tenureMonths": 83,
+      "priorDisputes": 0,
+      "homeCountry": "US",
+      "deviceId": "dev-004-primary"
+    },
+    {
+      "id": "CUST-005",
+      "name": "Ines Alder",
+      "tenureMonths": 45,
+      "priorDisputes": 1,
+      "homeCountry": "US",
+      "deviceId": "dev-005-primary"
+    },
+    {
+      "id": "CUST-006",
+      "name": "Nia Garrow",
+      "tenureMonths": 27,
+      "priorDisputes": 1,
+      "homeCountry": "US",
+      "deviceId": "dev-006-primary"
+    },
+    {
+      "id": "CUST-007",
+      "name": "Kofi Lowell",
+      "tenureMonths": 101,
+      "priorDisputes": 1,
+      "homeCountry": "US",
+      "deviceId": "dev-007-primary"
+    },
+    {
+      "id": "CUST-008",
+      "name": "Omar Dunmore",
+      "tenureMonths": 10,
+      "priorDisputes": 1,
+      "homeCountry": "US",
+      "deviceId": "dev-008-primary"
+    },
+    {
+      "id": "CUST-009",
+      "name": "Dara Fenwick",
+      "tenureMonths": 86,
+      "priorDisputes": 0,
+      "homeCountry": "US",
+      "deviceId": "dev-009-primary"
+    },
+    {
+      "id": "CUST-010",
+      "name": "Noah Fenwick",
+      "tenureMonths": 51,
+      "priorDisputes": 0,
+      "homeCountry": "US",
+      "deviceId": "dev-010-primary"
+    },
+    {
+      "id": "CUST-011",
+      "name": "Ravi Dunmore",
+      "tenureMonths": 42,
+      "priorDisputes": 0,
+      "homeCountry": "US",
+      "deviceId": "dev-011-primary"
+    },
+    {
+      "id": "CUST-012",
+      "name": "Ravi Brook",
+      "tenureMonths": 49,
+      "priorDisputes": 0,
+      "homeCountry": "US",
+      "deviceId": "dev-012-primary"
+    },
+    {
+      "id": "CUST-013",
+      "name": "Dara Jessup",
+      "tenureMonths": 88,
+      "priorDisputes": 0,
+      "homeCountry": "US",
+      "deviceId": "dev-013-primary"
+    },
+    {
+      "id": "CUST-014",
+      "name": "Tess Lowell",
+      "tenureMonths": 78,
+      "priorDisputes": 0,
+      "homeCountry": "US",
+      "deviceId": "dev-014-primary"
+    },
+    {
+      "id": "CUST-015",
+      "name": "Zara Kerrigan",
+      "tenureMonths": 20,
+      "priorDisputes": 0,
+      "homeCountry": "US",
+      "deviceId": "dev-015-primary"
+    },
+    {
+      "id": "CUST-016",
+      "name": "Nia Alder",
+      "tenureMonths": 67,
+      "priorDisputes": 0,
+      "homeCountry": "US",
+      "deviceId": "dev-016-primary"
+    },
+    {
+      "id": "CUST-017",
+      "name": "Liam Fenwick",
+      "tenureMonths": 47,
+      "priorDisputes": 0,
+      "homeCountry": "US",
+      "deviceId": "dev-017-primary"
+    },
+    {
+      "id": "CUST-018",
+      "name": "Liam Alder",
+      "tenureMonths": 119,
+      "priorDisputes": 0,
+      "homeCountry": "US",
+      "deviceId": "dev-018-primary"
+    },
+    {
+      "id": "CUST-019",
+      "name": "Omar Jessup",
+      "tenureMonths": 44,
+      "priorDisputes": 1,
+      "homeCountry": "US",
+      "deviceId": "dev-019-primary"
+    },
+    {
+      "id": "CUST-020",
+      "name": "Kofi Brook",
+      "tenureMonths": 35,
+      "priorDisputes": 1,
+      "homeCountry": "US",
+      "deviceId": "dev-020-primary"
+    },
+    {
+      "id": "CUST-021",
+      "name": "Ines Castell",
+      "tenureMonths": 74,
+      "priorDisputes": 1,
+      "homeCountry": "US",
+      "deviceId": "dev-021-primary"
+    },
+    {
+      "id": "CUST-022",
+      "name": "Ravi Ellery",
+      "tenureMonths": 99,
+      "priorDisputes": 1,
+      "homeCountry": "US",
+      "deviceId": "dev-022-primary"
+    },
+    {
+      "id": "CUST-023",
+      "name": "Dara Lowell",
+      "tenureMonths": 22,
+      "priorDisputes": 1,
+      "homeCountry": "US",
+      "deviceId": "dev-023-primary"
+    },
+    {
+      "id": "CUST-024",
+      "name": "Dara Lowell",
+      "tenureMonths": 94,
+      "priorDisputes": 0,
+      "homeCountry": "US",
+      "deviceId": "dev-024-primary"
+    },
+    {
+      "id": "CUST-025",
+      "name": "Nia Castell",
+      "tenureMonths": 111,
+      "priorDisputes": 0,
+      "homeCountry": "US",
+      "deviceId": "dev-025-primary"
+    },
+    {
+      "id": "CUST-026",
+      "name": "Liam Kerrigan",
+      "tenureMonths": 23,
+      "priorDisputes": 1,
+      "homeCountry": "US",
+      "deviceId": "dev-026-primary"
+    },
+    {
+      "id": "CUST-027",
+      "name": "Kofi Dunmore",
+      "tenureMonths": 31,
+      "priorDisputes": 1,
+      "homeCountry": "US",
+      "deviceId": "dev-027-primary"
+    },
+    {
+      "id": "CUST-028",
+      "name": "Lena Fenwick",
+      "tenureMonths": 43,
+      "priorDisputes": 0,
+      "homeCountry": "US",
+      "deviceId": "dev-028-primary"
+    },
+    {
+      "id": "CUST-029",
+      "name": "Leo Lowell",
+      "tenureMonths": 14,
+      "priorDisputes": 1,
+      "homeCountry": "US",
+      "deviceId": "dev-029-primary"
+    },
+    {
+      "id": "CUST-030",
+      "name": "Zara Ingram",
+      "tenureMonths": 91,
+      "priorDisputes": 0,
+      "homeCountry": "US",
+      "deviceId": "dev-030-primary"
+    }
+  ],
+  "transactions": [
+    {
+      "id": "TXN-0001",
+      "customerId": "CUST-001",
+      "country": "US",
+      "channel": "card_present",
+      "merchant": "BREW & BEAN",
+      "mcc": "5814",
+      "amountCents": 1740,
+      "postedAt": "2026-10-09T10:00:00.000Z"
+    },
+    {
+      "id": "TXN-0002",
+      "customerId": "CUST-001",
+      "country": "US",
+      "channel": "card_present",
+      "merchant": "CORNER GROCER",
+      "mcc": "5411",
+      "amountCents": 1201,
+      "postedAt": "2026-10-09T11:00:00.000Z"
+    },
+    {
+      "id": "TXN-0003",
+      "customerId": "CUST-001",
+      "country": "US",
+      "channel": "card_present",
+      "merchant": "GREENLEAF PHARMACY",
+      "mcc": "5912",
+      "amountCents": 5372,
+      "postedAt": "2026-11-07T22:00:00.000Z"
+    },
+    {
+      "id": "TXN-0004",
+      "customerId": "CUST-001",
+      "country": "US",
+      "channel": "card_present",
+      "merchant": "GREENLEAF PHARMACY",
+      "mcc": "5912",
+      "amountCents": 870,
+      "postedAt": "2026-10-14T11:00:00.000Z"
+    },
+    {
+      "id": "TXN-0005",
+      "customerId": "CUST-001",
+      "country": "US",
+      "channel": "card_present",
+      "merchant": "PAGETURN BOOKS",
+      "mcc": "5942",
+      "amountCents": 7670,
+      "postedAt": "2026-10-31T22:00:00.000Z"
+    },
+    {
+      "id": "TXN-0006",
+      "customerId": "CUST-001",
+      "country": "US",
+      "channel": "card_present",
+      "merchant": "CORNER GROCER",
+      "mcc": "5411",
+      "amountCents": 1149,
+      "postedAt": "2026-11-16T15:00:00.000Z"
+    },
+    {
+      "id": "TXN-0007",
+      "customerId": "CUST-001",
+      "country": "US",
+      "channel": "card_present",
+      "merchant": "BREW & BEAN",
+      "mcc": "5814",
+      "amountCents": 7105,
+      "postedAt": "2026-10-31T19:00:00.000Z"
+    },
+    {
+      "id": "TXN-0008",
+      "customerId": "CUST-001",
+      "country": "US",
+      "channel": "card_not_present",
+      "deviceId": "dev-unknown-9063",
+      "ipCountry": "VN",
+      "merchant": "QUICKCART MARKET",
+      "mcc": "5732",
+      "amountCents": 40570,
+      "postedAt": "2026-11-24T00:00:00.000Z"
+    },
+    {
+      "id": "TXN-0009",
+      "customerId": "CUST-002",
+      "country": "US",
+      "channel": "card_present",
+      "merchant": "BREW & BEAN",
+      "mcc": "5814",
+      "amountCents": 4127,
+      "postedAt": "2026-10-11T07:00:00.000Z"
+    },
+    {
+      "id": "TXN-0010",
+      "customerId": "CUST-002",
+      "country": "US",
+      "channel": "card_present",
+      "merchant": "BREW & BEAN",
+      "mcc": "5814",
+      "amountCents": 6268,
+      "postedAt": "2026-11-20T19:00:00.000Z"
+    },
+    {
+      "id": "TXN-0011",
+      "customerId": "CUST-002",
+      "country": "US",
+      "channel": "card_present",
+      "merchant": "GREENLEAF PHARMACY",
+      "mcc": "5912",
+      "amountCents": 4077,
+      "postedAt": "2026-11-18T17:00:00.000Z"
+    },
+    {
+      "id": "TXN-0012",
+      "customerId": "CUST-002",
+      "country": "US",
+      "channel": "card_present",
+      "merchant": "METRO TRANSIT",
+      "mcc": "4111",
+      "amountCents": 1020,
+      "postedAt": "2026-10-27T14:00:00.000Z"
+    },
+    {
+      "id": "TXN-0013",
+      "customerId": "CUST-002",
+      "country": "US",
+      "channel": "card_present",
+      "merchant": "CORNER GROCER",
+      "mcc": "5411",
+      "amountCents": 5822,
+      "postedAt": "2026-10-11T11:00:00.000Z"
+    },
+    {
+      "id": "TXN-0014",
+      "customerId": "CUST-002",
+      "country": "US",
+      "channel": "card_present",
+      "merchant": "CORNER GROCER",
+      "mcc": "5411",
+      "amountCents": 1951,
+      "postedAt": "2026-10-23T10:00:00.000Z"
+    },
+    {
+      "id": "TXN-0015",
+      "customerId": "CUST-002",
+      "country": "US",
+      "channel": "card_present",
+      "merchant": "FUELMART",
+      "mcc": "5541",
+      "amountCents": 8606,
+      "postedAt": "2026-11-08T06:00:00.000Z"
+    },
+    {
+      "id": "TXN-0016",
+      "customerId": "CUST-002",
+      "country": "US",
+      "channel": "card_not_present",
+      "deviceId": "dev-unknown-8109",
+      "ipCountry": "RO",
+      "merchant": "SNEAKERVAULT",
+      "mcc": "5732",
+      "amountCents": 82712,
+      "postedAt": "2026-11-20T00:00:00.000Z"
+    },
+    {
+      "id": "TXN-0017",
+      "customerId": "CUST-003",
+      "country": "US",
+      "channel": "card_present",
+      "merchant": "GREENLEAF PHARMACY",
+      "mcc": "5912",
+      "amountCents": 8660,
+      "postedAt": "2026-10-13T16:00:00.000Z"
+    },
+    {
+      "id": "TXN-0018",
+      "customerId": "CUST-003",
+      "country": "US",
+      "channel": "card_present",
+      "merchant": "FUELMART",
+      "mcc": "5541",
+      "amountCents": 3543,
+      "postedAt": "2026-10-30T12:00:00.000Z"
+    },
+    {
+      "id": "TXN-0019",
+      "customerId": "CUST-003",
+      "country": "US",
+      "channel": "card_present",
+      "merchant": "GREENLEAF PHARMACY",
+      "mcc": "5912",
+      "amountCents": 5259,
+      "postedAt": "2026-11-25T00:00:00.000Z"
+    },
+    {
+      "id": "TXN-0020",
+      "customerId": "CUST-003",
+      "country": "US",
+      "channel": "card_present",
+      "merchant": "CORNER GROCER",
+      "mcc": "5411",
+      "amountCents": 8450,
+      "postedAt": "2026-10-07T17:00:00.000Z"
+    },
+    {
+      "id": "TXN-0021",
+      "customerId": "CUST-003",
+      "country": "US",
+      "channel": "card_present",
+      "merchant": "BREW & BEAN",
+      "mcc": "5814",
+      "amountCents": 8493,
+      "postedAt": "2026-11-17T08:00:00.000Z"
+    },
+    {
+      "id": "TXN-0022",
+      "customerId": "CUST-003",
+      "country": "US",
+      "channel": "card_present",
+      "merchant": "METRO TRANSIT",
+      "mcc": "4111",
+      "amountCents": 6597,
+      "postedAt": "2026-10-21T00:00:00.000Z"
+    },
+    {
+      "id": "TXN-0023",
+      "customerId": "CUST-003",
+      "country": "US",
+      "channel": "card_present",
+      "merchant": "METRO TRANSIT",
+      "mcc": "4111",
+      "amountCents": 8505,
+      "postedAt": "2026-11-26T17:00:00.000Z"
+    },
+    {
+      "id": "TXN-0024",
+      "customerId": "CUST-003",
+      "country": "US",
+      "channel": "card_not_present",
+      "deviceId": "dev-unknown-7751",
+      "ipCountry": "BR",
+      "merchant": "SNEAKERVAULT",
+      "mcc": "5732",
+      "amountCents": 64071,
+      "postedAt": "2026-11-23T00:00:00.000Z"
+    },
+    {
+      "id": "TXN-0025",
+      "customerId": "CUST-004",
+      "country": "US",
+      "channel": "card_present",
+      "merchant": "BREW & BEAN",
+      "mcc": "5814",
+      "amountCents": 3989,
+      "postedAt": "2026-10-21T07:00:00.000Z"
+    },
+    {
+      "id": "TXN-0026",
+      "customerId": "CUST-004",
+      "country": "US",
+      "channel": "card_present",
+      "merchant": "BREW & BEAN",
+      "mcc": "5814",
+      "amountCents": 837,
+      "postedAt": "2026-11-18T16:00:00.000Z"
+    },
+    {
+      "id": "TXN-0027",
+      "customerId": "CUST-004",
+      "country": "US",
+      "channel": "card_present",
+      "merchant": "METRO TRANSIT",
+      "mcc": "4111",
+      "amountCents": 7225,
+      "postedAt": "2026-11-25T18:00:00.000Z"
+    },
+    {
+      "id": "TXN-0028",
+      "customerId": "CUST-004",
+      "country": "US",
+      "channel": "card_present",
+      "merchant": "FUELMART",
+      "mcc": "5541",
+      "amountCents": 1555,
+      "postedAt": "2026-10-17T07:00:00.000Z"
+    },
+    {
+      "id": "TXN-0029",
+      "customerId": "CUST-004",
+      "country": "US",
+      "channel": "card_present",
+      "merchant": "METRO TRANSIT",
+      "mcc": "4111",
+      "amountCents": 5398,
+      "postedAt": "2026-11-02T20:00:00.000Z"
+    },
+    {
+      "id": "TXN-0030",
+      "customerId": "CUST-004",
+      "country": "US",
+      "channel": "card_present",
+      "merchant": "BREW & BEAN",
+      "mcc": "5814",
+      "amountCents": 7215,
+      "postedAt": "2026-11-13T10:00:00.000Z"
+    },
+    {
+      "id": "TXN-0031",
+      "customerId": "CUST-004",
+      "country": "US",
+      "channel": "card_present",
+      "merchant": "METRO TRANSIT",
+      "mcc": "4111",
+      "amountCents": 794,
+      "postedAt": "2026-11-04T13:00:00.000Z"
+    },
+    {
+      "id": "TXN-0032",
+      "customerId": "CUST-004",
+      "country": "US",
+      "channel": "card_not_present",
+      "deviceId": "dev-004-primary",
+      "ipCountry": "US",
+      "merchant": "TRAILGEAR OUTFITTERS",
+      "mcc": "5815",
+      "amountCents": 5709,
+      "postedAt": "2026-10-27T00:00:00.000Z"
+    },
+    {
+      "id": "TXN-0033",
+      "customerId": "CUST-004",
+      "country": "US",
+      "channel": "card_not_present",
+      "deviceId": "dev-004-primary",
+      "ipCountry": "US",
+      "merchant": "TRAILGEAR OUTFITTERS",
+      "mcc": "5815",
+      "amountCents": 5282,
+      "postedAt": "2026-09-27T00:00:00.000Z"
+    },
+    {
+      "id": "TXN-0034",
+      "customerId": "CUST-004",
+      "country": "US",
+      "channel": "card_not_present",
+      "deviceId": "dev-004-primary",
+      "ipCountry": "US",
+      "merchant": "TRAILGEAR OUTFITTERS",
+      "mcc": "5815",
+      "amountCents": 1980,
+      "postedAt": "2026-08-28T00:00:00.000Z"
+    },
+    {
+      "id": "TXN-0035",
+      "customerId": "CUST-004",
+      "country": "US",
+      "channel": "card_not_present",
+      "deviceId": "dev-004-primary",
+      "ipCountry": "US",
+      "merchant": "TRAILGEAR OUTFITTERS",
+      "mcc": "5815",
+      "amountCents": 1968,
+      "postedAt": "2026-11-16T00:00:00.000Z"
+    },
+    {
+      "id": "TXN-0036",
+      "customerId": "CUST-005",
+      "country": "US",
+      "channel": "card_present",
+      "merchant": "CORNER GROCER",
+      "mcc": "5411",
+      "amountCents": 3546,
+      "postedAt": "2026-11-16T23:00:00.000Z"
+    },
+    {
+      "id": "TXN-0037",
+      "customerId": "CUST-005",
+      "country": "US",
+      "channel": "card_present",
+      "merchant": "FUELMART",
+      "mcc": "5541",
+      "amountCents": 2332,
+      "postedAt": "2026-10-18T21:00:00.000Z"
+    },
+    {
+      "id": "TXN-0038",
+      "customerId": "CUST-005",
+      "country": "US",
+      "channel": "card_present",
+      "merchant": "CORNER GROCER",
+      "mcc": "5411",
+      "amountCents": 1335,
+      "postedAt": "2026-10-13T19:00:00.000Z"
+    },
+    {
+      "id": "TXN-0039",
+      "customerId": "CUST-005",
+      "country": "US",
+      "channel": "card_present",
+      "merchant": "PAGETURN BOOKS",
+      "mcc": "5942",
+      "amountCents": 4433,
+      "postedAt": "2026-11-19T20:00:00.000Z"
+    },
+    {
+      "id": "TXN-0040",
+      "customerId": "CUST-005",
+      "country": "US",
+      "channel": "card_present",
+      "merchant": "CORNER GROCER",
+      "mcc": "5411",
+      "amountCents": 7219,
+      "postedAt": "2026-10-11T11:00:00.000Z"
+    },
+    {
+      "id": "TXN-0041",
+      "customerId": "CUST-005",
+      "country": "US",
+      "channel": "card_present",
+      "merchant": "FUELMART",
+      "mcc": "5541",
+      "amountCents": 1530,
+      "postedAt": "2026-11-11T13:00:00.000Z"
+    },
+    {
+      "id": "TXN-0042",
+      "customerId": "CUST-005",
+      "country": "US",
+      "channel": "card_present",
+      "merchant": "PAGETURN BOOKS",
+      "mcc": "5942",
+      "amountCents": 7582,
+      "postedAt": "2026-11-04T18:00:00.000Z"
+    },
+    {
+      "id": "TXN-0043",
+      "customerId": "CUST-005",
+      "country": "US",
+      "channel": "card_not_present",
+      "deviceId": "dev-005-primary",
+      "ipCountry": "US",
+      "merchant": "TRAILGEAR OUTFITTERS",
+      "mcc": "5815",
+      "amountCents": 2514,
+      "postedAt": "2026-10-27T00:00:00.000Z"
+    },
+    {
+      "id": "TXN-0044",
+      "customerId": "CUST-005",
+      "country": "US",
+      "channel": "card_not_present",
+      "deviceId": "dev-005-primary",
+      "ipCountry": "US",
+      "merchant": "TRAILGEAR OUTFITTERS",
+      "mcc": "5815",
+      "amountCents": 5453,
+      "postedAt": "2026-09-27T00:00:00.000Z"
+    },
+    {
+      "id": "TXN-0045",
+      "customerId": "CUST-005",
+      "country": "US",
+      "channel": "card_not_present",
+      "deviceId": "dev-005-primary",
+      "ipCountry": "US",
+      "merchant": "TRAILGEAR OUTFITTERS",
+      "mcc": "5815",
+      "amountCents": 3858,
+      "postedAt": "2026-08-28T00:00:00.000Z"
+    },
+    {
+      "id": "TXN-0046",
+      "customerId": "CUST-005",
+      "country": "US",
+      "channel": "card_not_present",
+      "deviceId": "dev-005-primary",
+      "ipCountry": "US",
+      "merchant": "TRAILGEAR OUTFITTERS",
+      "mcc": "5815",
+      "amountCents": 3333,
+      "postedAt": "2026-11-10T00:00:00.000Z"
+    },
+    {
+      "id": "TXN-0047",
+      "customerId": "CUST-006",
+      "country": "US",
+      "channel": "card_present",
+      "merchant": "FUELMART",
+      "mcc": "5541",
+      "amountCents": 809,
+      "postedAt": "2026-10-10T20:00:00.000Z"
+    },
+    {
+      "id": "TXN-0048",
+      "customerId": "CUST-006",
+      "country": "US",
+      "channel": "card_present",
+      "merchant": "FUELMART",
+      "mcc": "5541",
+      "amountCents": 2948,
+      "postedAt": "2026-11-13T21:00:00.000Z"
+    },
+    {
+      "id": "TXN-0049",
+      "customerId": "CUST-006",
+      "country": "US",
+      "channel": "card_present",
+      "merchant": "FUELMART",
+      "mcc": "5541",
+      "amountCents": 2724,
+      "postedAt": "2026-11-21T08:00:00.000Z"
+    },
+    {
+      "id": "TXN-0050",
+      "customerId": "CUST-006",
+      "country": "US",
+      "channel": "card_present",
+      "merchant": "CORNER GROCER",
+      "mcc": "5411",
+      "amountCents": 433,
+      "postedAt": "2026-10-17T23:00:00.000Z"
+    },
+    {
+      "id": "TXN-0051",
+      "customerId": "CUST-006",
+      "country": "US",
+      "channel": "card_present",
+      "merchant": "METRO TRANSIT",
+      "mcc": "4111",
+      "amountCents": 3125,
+      "postedAt": "2026-10-11T09:00:00.000Z"
+    },
+    {
+      "id": "TXN-0052",
+      "customerId": "CUST-006",
+      "country": "US",
+      "channel": "card_present",
+      "merchant": "METRO TRANSIT",
+      "mcc": "4111",
+      "amountCents": 6150,
+      "postedAt": "2026-10-11T23:00:00.000Z"
+    },
+    {
+      "id": "TXN-0053",
+      "customerId": "CUST-006",
+      "country": "US",
+      "channel": "card_present",
+      "merchant": "BREW & BEAN",
+      "mcc": "5814",
+      "amountCents": 4322,
+      "postedAt": "2026-11-20T23:00:00.000Z"
+    },
+    {
+      "id": "TXN-0054",
+      "customerId": "CUST-006",
+      "country": "US",
+      "channel": "card_not_present",
+      "deviceId": "dev-006-primary",
+      "ipCountry": "US",
+      "merchant": "FRESHBOX MEALS",
+      "mcc": "5815",
+      "amountCents": 2617,
+      "postedAt": "2026-10-27T00:00:00.000Z"
+    },
+    {
+      "id": "TXN-0055",
+      "customerId": "CUST-006",
+      "country": "US",
+      "channel": "card_not_present",
+      "deviceId": "dev-006-primary",
+      "ipCountry": "US",
+      "merchant": "FRESHBOX MEALS",
+      "mcc": "5815",
+      "amountCents": 2042,
+      "postedAt": "2026-09-27T00:00:00.000Z"
+    },
+    {
+      "id": "TXN-0056",
+      "customerId": "CUST-006",
+      "country": "US",
+      "channel": "card_not_present",
+      "deviceId": "dev-006-primary",
+      "ipCountry": "US",
+      "merchant": "FRESHBOX MEALS",
+      "mcc": "5815",
+      "amountCents": 2670,
+      "postedAt": "2026-08-28T00:00:00.000Z"
+    },
+    {
+      "id": "TXN-0057",
+      "customerId": "CUST-006",
+      "country": "US",
+      "channel": "card_not_present",
+      "deviceId": "dev-006-primary",
+      "ipCountry": "US",
+      "merchant": "FRESHBOX MEALS",
+      "mcc": "5815",
+      "amountCents": 4107,
+      "postedAt": "2026-11-14T00:00:00.000Z"
+    },
+    {
+      "id": "TXN-0058",
+      "customerId": "CUST-007",
+      "country": "US",
+      "channel": "card_present",
+      "merchant": "CORNER GROCER",
+      "mcc": "5411",
+      "amountCents": 5891,
+      "postedAt": "2026-10-07T15:00:00.000Z"
+    },
+    {
+      "id": "TXN-0059",
+      "customerId": "CUST-007",
+      "country": "US",
+      "channel": "card_present",
+      "merchant": "FUELMART",
+      "mcc": "5541",
+      "amountCents": 2799,
+      "postedAt": "2026-10-18T05:00:00.000Z"
+    },
+    {
+      "id": "TXN-0060",
+      "customerId": "CUST-007",
+      "country": "US",
+      "channel": "card_present",
+      "merchant": "CORNER GROCER",
+      "mcc": "5411",
+      "amountCents": 8489,
+      "postedAt": "2026-11-26T21:00:00.000Z"
+    },
+    {
+      "id": "TXN-0061",
+      "customerId": "CUST-007",
+      "country": "US",
+      "channel": "card_present",
+      "merchant": "PAGETURN BOOKS",
+      "mcc": "5942",
+      "amountCents": 3354,
+      "postedAt": "2026-10-09T23:00:00.000Z"
+    },
+    {
+      "id": "TXN-0062",
+      "customerId": "CUST-007",
+      "country": "US",
+      "channel": "card_present",
+      "merchant": "PAGETURN BOOKS",
+      "mcc": "5942",
+      "amountCents": 6417,
+      "postedAt": "2026-11-08T04:00:00.000Z"
+    },
+    {
+      "id": "TXN-0063",
+      "customerId": "CUST-007",
+      "country": "US",
+      "channel": "card_present",
+      "merchant": "FUELMART",
+      "mcc": "5541",
+      "amountCents": 7001,
+      "postedAt": "2026-10-18T07:00:00.000Z"
+    },
+    {
+      "id": "TXN-0064",
+      "customerId": "CUST-007",
+      "country": "US",
+      "channel": "card_present",
+      "merchant": "METRO TRANSIT",
+      "mcc": "4111",
+      "amountCents": 8881,
+      "postedAt": "2026-10-30T17:00:00.000Z"
+    },
+    {
+      "id": "TXN-0065",
+      "customerId": "CUST-007",
+      "country": "US",
+      "channel": "card_present",
+      "merchant": "METRO TRANSIT",
+      "mcc": "4111",
+      "amountCents": 11027,
+      "postedAt": "2026-11-24T00:00:00.000Z"
+    },
+    {
+      "id": "TXN-0066",
+      "customerId": "CUST-007",
+      "country": "US",
+      "channel": "card_present",
+      "merchant": "METRO TRANSIT",
+      "mcc": "4111",
+      "amountCents": 11027,
+      "postedAt": "2026-11-24T00:03:00.000Z"
+    },
+    {
+      "id": "TXN-0067",
+      "customerId": "CUST-008",
+      "country": "US",
+      "channel": "card_present",
+      "merchant": "FUELMART",
+      "mcc": "5541",
+      "amountCents": 4265,
+      "postedAt": "2026-10-10T04:00:00.000Z"
+    },
+    {
+      "id": "TXN-0068",
+      "customerId": "CUST-008",
+      "country": "US",
+      "channel": "card_present",
+      "merchant": "FUELMART",
+      "mcc": "5541",
+      "amountCents": 9391,
+      "postedAt": "2026-10-21T13:00:00.000Z"
+    },
+    {
+      "id": "TXN-0069",
+      "customerId": "CUST-008",
+      "country": "US",
+      "channel": "card_present",
+      "merchant": "GREENLEAF PHARMACY",
+      "mcc": "5912",
+      "amountCents": 6865,
+      "postedAt": "2026-10-18T11:00:00.000Z"
+    },
+    {
+      "id": "TXN-0070",
+      "customerId": "CUST-008",
+      "country": "US",
+      "channel": "card_present",
+      "merchant": "CORNER GROCER",
+      "mcc": "5411",
+      "amountCents": 3692,
+      "postedAt": "2026-11-03T12:00:00.000Z"
+    },
+    {
+      "id": "TXN-0071",
+      "customerId": "CUST-008",
+      "country": "US",
+      "channel": "card_present",
+      "merchant": "GREENLEAF PHARMACY",
+      "mcc": "5912",
+      "amountCents": 2013,
+      "postedAt": "2026-10-13T19:00:00.000Z"
+    },
+    {
+      "id": "TXN-0072",
+      "customerId": "CUST-008",
+      "country": "US",
+      "channel": "card_present",
+      "merchant": "BREW & BEAN",
+      "mcc": "5814",
+      "amountCents": 5547,
+      "postedAt": "2026-10-08T14:00:00.000Z"
+    },
+    {
+      "id": "TXN-0073",
+      "customerId": "CUST-008",
+      "country": "US",
+      "channel": "card_present",
+      "merchant": "METRO TRANSIT",
+      "mcc": "4111",
+      "amountCents": 7728,
+      "postedAt": "2026-11-11T11:00:00.000Z"
+    },
+    {
+      "id": "TXN-0074",
+      "customerId": "CUST-008",
+      "country": "US",
+      "channel": "card_present",
+      "merchant": "GREENLEAF PHARMACY",
+      "mcc": "5912",
+      "amountCents": 5711,
+      "postedAt": "2026-11-29T00:00:00.000Z"
+    },
+    {
+      "id": "TXN-0075",
+      "customerId": "CUST-008",
+      "country": "US",
+      "channel": "card_present",
+      "merchant": "GREENLEAF PHARMACY",
+      "mcc": "5912",
+      "amountCents": 5711,
+      "postedAt": "2026-11-29T00:03:00.000Z"
+    },
+    {
+      "id": "TXN-0076",
+      "customerId": "CUST-009",
+      "country": "US",
+      "channel": "card_present",
+      "merchant": "GREENLEAF PHARMACY",
+      "mcc": "5912",
+      "amountCents": 6488,
+      "postedAt": "2026-11-20T00:00:00.000Z"
+    },
+    {
+      "id": "TXN-0077",
+      "customerId": "CUST-009",
+      "country": "US",
+      "channel": "card_present",
+      "merchant": "BREW & BEAN",
+      "mcc": "5814",
+      "amountCents": 5329,
+      "postedAt": "2026-10-23T21:00:00.000Z"
+    },
+    {
+      "id": "TXN-0078",
+      "customerId": "CUST-009",
+      "country": "US",
+      "channel": "card_present",
+      "merchant": "CORNER GROCER",
+      "mcc": "5411",
+      "amountCents": 1328,
+      "postedAt": "2026-11-19T17:00:00.000Z"
+    },
+    {
+      "id": "TXN-0079",
+      "customerId": "CUST-009",
+      "country": "US",
+      "channel": "card_present",
+      "merchant": "BREW & BEAN",
+      "mcc": "5814",
+      "amountCents": 2006,
+      "postedAt": "2026-10-17T00:00:00.000Z"
+    },
+    {
+      "id": "TXN-0080",
+      "customerId": "CUST-009",
+      "country": "US",
+      "channel": "card_present",
+      "merchant": "FUELMART",
+      "mcc": "5541",
+      "amountCents": 9016,
+      "postedAt": "2026-11-28T11:00:00.000Z"
+    },
+    {
+      "id": "TXN-0081",
+      "customerId": "CUST-009",
+      "country": "US",
+      "channel": "card_present",
+      "merchant": "METRO TRANSIT",
+      "mcc": "4111",
+      "amountCents": 1449,
+      "postedAt": "2026-11-04T05:00:00.000Z"
+    },
+    {
+      "id": "TXN-0082",
+      "customerId": "CUST-009",
+      "country": "US",
+      "channel": "card_present",
+      "merchant": "FUELMART",
+      "mcc": "5541",
+      "amountCents": 3345,
+      "postedAt": "2026-10-29T00:00:00.000Z"
+    },
+    {
+      "id": "TXN-0083",
+      "customerId": "CUST-009",
+      "country": "US",
+      "channel": "card_present",
+      "merchant": "METRO TRANSIT",
+      "mcc": "4111",
+      "amountCents": 1653,
+      "postedAt": "2026-11-21T00:00:00.000Z"
+    },
+    {
+      "id": "TXN-0084",
+      "customerId": "CUST-009",
+      "country": "US",
+      "channel": "card_present",
+      "merchant": "METRO TRANSIT",
+      "mcc": "4111",
+      "amountCents": 1653,
+      "postedAt": "2026-11-21T00:03:00.000Z"
+    },
+    {
+      "id": "TXN-0085",
+      "customerId": "CUST-010",
+      "country": "US",
+      "channel": "card_present",
+      "merchant": "GREENLEAF PHARMACY",
+      "mcc": "5912",
+      "amountCents": 5568,
+      "postedAt": "2026-10-17T22:00:00.000Z"
+    },
+    {
+      "id": "TXN-0086",
+      "customerId": "CUST-010",
+      "country": "US",
+      "channel": "card_present",
+      "merchant": "GREENLEAF PHARMACY",
+      "mcc": "5912",
+      "amountCents": 4517,
+      "postedAt": "2026-11-16T18:00:00.000Z"
+    },
+    {
+      "id": "TXN-0087",
+      "customerId": "CUST-010",
+      "country": "US",
+      "channel": "card_present",
+      "merchant": "GREENLEAF PHARMACY",
+      "mcc": "5912",
+      "amountCents": 8981,
+      "postedAt": "2026-11-03T00:00:00.000Z"
+    },
+    {
+      "id": "TXN-0088",
+      "customerId": "CUST-010",
+      "country": "US",
+      "channel": "card_present",
+      "merchant": "METRO TRANSIT",
+      "mcc": "4111",
+      "amountCents": 5536,
+      "postedAt": "2026-11-20T23:00:00.000Z"
+    },
+    {
+      "id": "TXN-0089",
+      "customerId": "CUST-010",
+      "country": "US",
+      "channel": "card_present",
+      "merchant": "BREW & BEAN",
+      "mcc": "5814",
+      "amountCents": 9092,
+      "postedAt": "2026-11-22T12:00:00.000Z"
+    },
+    {
+      "id": "TXN-0090",
+      "customerId": "CUST-010",
+      "country": "US",
+      "channel": "card_present",
+      "merchant": "GREENLEAF PHARMACY",
+      "mcc": "5912",
+      "amountCents": 9448,
+      "postedAt": "2026-11-07T23:00:00.000Z"
+    },
+    {
+      "id": "TXN-0091",
+      "customerId": "CUST-010",
+      "country": "US",
+      "channel": "card_present",
+      "merchant": "BREW & BEAN",
+      "mcc": "5814",
+      "amountCents": 2415,
+      "postedAt": "2026-10-12T19:00:00.000Z"
+    },
+    {
+      "id": "TXN-0092",
+      "customerId": "CUST-010",
+      "country": "US",
+      "channel": "recurring",
+      "deviceId": "dev-010-primary",
+      "ipCountry": "US",
+      "merchant": "CLOUDVAULT STORAGE",
+      "mcc": "5968",
+      "amountCents": 2046,
+      "postedAt": "2026-10-20T00:00:00.000Z"
+    },
+    {
+      "id": "TXN-0093",
+      "customerId": "CUST-010",
+      "country": "US",
+      "channel": "recurring",
+      "deviceId": "dev-010-primary",
+      "ipCountry": "US",
+      "merchant": "CLOUDVAULT STORAGE",
+      "mcc": "5968",
+      "amountCents": 2046,
+      "postedAt": "2026-09-20T00:00:00.000Z"
+    },
+    {
+      "id": "TXN-0094",
+      "customerId": "CUST-010",
+      "country": "US",
+      "channel": "recurring",
+      "deviceId": "dev-010-primary",
+      "ipCountry": "US",
+      "merchant": "CLOUDVAULT STORAGE",
+      "mcc": "5968",
+      "amountCents": 2046,
+      "postedAt": "2026-08-21T00:00:00.000Z"
+    },
+    {
+      "id": "TXN-0095",
+      "customerId": "CUST-010",
+      "country": "US",
+      "channel": "recurring",
+      "deviceId": "dev-010-primary",
+      "ipCountry": "US",
+      "merchant": "CLOUDVAULT STORAGE",
+      "mcc": "5968",
+      "amountCents": 2046,
+      "postedAt": "2026-11-27T00:00:00.000Z"
+    },
+    {
+      "id": "TXN-0096",
+      "customerId": "CUST-011",
+      "country": "US",
+      "channel": "card_present",
+      "merchant": "PAGETURN BOOKS",
+      "mcc": "5942",
+      "amountCents": 8268,
+      "postedAt": "2026-10-19T08:00:00.000Z"
+    },
+    {
+      "id": "TXN-0097",
+      "customerId": "CUST-011",
+      "country": "US",
+      "channel": "card_present",
+      "merchant": "GREENLEAF PHARMACY",
+      "mcc": "5912",
+      "amountCents": 4853,
+      "postedAt": "2026-10-25T15:00:00.000Z"
+    },
+    {
+      "id": "TXN-0098",
+      "customerId": "CUST-011",
+      "country": "US",
+      "channel": "card_present",
+      "merchant": "CORNER GROCER",
+      "mcc": "5411",
+      "amountCents": 2427,
+      "postedAt": "2026-10-28T09:00:00.000Z"
+    },
+    {
+      "id": "TXN-0099",
+      "customerId": "CUST-011",
+      "country": "US",
+      "channel": "card_present",
+      "merchant": "GREENLEAF PHARMACY",
+      "mcc": "5912",
+      "amountCents": 2637,
+      "postedAt": "2026-11-06T22:00:00.000Z"
+    },
+    {
+      "id": "TXN-0100",
+      "customerId": "CUST-011",
+      "country": "US",
+      "channel": "card_present",
+      "merchant": "FUELMART",
+      "mcc": "5541",
+      "amountCents": 4206,
+      "postedAt": "2026-11-25T00:00:00.000Z"
+    },
+    {
+      "id": "TXN-0101",
+      "customerId": "CUST-011",
+      "country": "US",
+      "channel": "card_present",
+      "merchant": "PAGETURN BOOKS",
+      "mcc": "5942",
+      "amountCents": 6827,
+      "postedAt": "2026-10-24T13:00:00.000Z"
+    },
+    {
+      "id": "TXN-0102",
+      "customerId": "CUST-011",
+      "country": "US",
+      "channel": "card_present",
+      "merchant": "BREW & BEAN",
+      "mcc": "5814",
+      "amountCents": 9392,
+      "postedAt": "2026-11-05T13:00:00.000Z"
+    },
+    {
+      "id": "TXN-0103",
+      "customerId": "CUST-011",
+      "country": "US",
+      "channel": "recurring",
+      "deviceId": "dev-011-primary",
+      "ipCountry": "US",
+      "merchant": "LANGLEARN PLUS",
+      "mcc": "5968",
+      "amountCents": 2463,
+      "postedAt": "2026-10-20T00:00:00.000Z"
+    },
+    {
+      "id": "TXN-0104",
+      "customerId": "CUST-011",
+      "country": "US",
+      "channel": "recurring",
+      "deviceId": "dev-011-primary",
+      "ipCountry": "US",
+      "merchant": "LANGLEARN PLUS",
+      "mcc": "5968",
+      "amountCents": 2463,
+      "postedAt": "2026-09-20T00:00:00.000Z"
+    },
+    {
+      "id": "TXN-0105",
+      "customerId": "CUST-011",
+      "country": "US",
+      "channel": "recurring",
+      "deviceId": "dev-011-primary",
+      "ipCountry": "US",
+      "merchant": "LANGLEARN PLUS",
+      "mcc": "5968",
+      "amountCents": 2463,
+      "postedAt": "2026-08-21T00:00:00.000Z"
+    },
+    {
+      "id": "TXN-0106",
+      "customerId": "CUST-011",
+      "country": "US",
+      "channel": "recurring",
+      "deviceId": "dev-011-primary",
+      "ipCountry": "US",
+      "merchant": "LANGLEARN PLUS",
+      "mcc": "5968",
+      "amountCents": 2463,
+      "postedAt": "2026-11-25T00:00:00.000Z"
+    },
+    {
+      "id": "TXN-0107",
+      "customerId": "CUST-012",
+      "country": "US",
+      "channel": "card_present",
+      "merchant": "BREW & BEAN",
+      "mcc": "5814",
+      "amountCents": 4295,
+      "postedAt": "2026-11-15T05:00:00.000Z"
+    },
+    {
+      "id": "TXN-0108",
+      "customerId": "CUST-012",
+      "country": "US",
+      "channel": "card_present",
+      "merchant": "GREENLEAF PHARMACY",
+      "mcc": "5912",
+      "amountCents": 1536,
+      "postedAt": "2026-10-18T13:00:00.000Z"
+    },
+    {
+      "id": "TXN-0109",
+      "customerId": "CUST-012",
+      "country": "US",
+      "channel": "card_present",
+      "merchant": "METRO TRANSIT",
+      "mcc": "4111",
+      "amountCents": 5127,
+      "postedAt": "2026-10-27T04:00:00.000Z"
+    },
+    {
+      "id": "TXN-0110",
+      "customerId": "CUST-012",
+      "country": "US",
+      "channel": "card_present",
+      "merchant": "PAGETURN BOOKS",
+      "mcc": "5942",
+      "amountCents": 7280,
+      "postedAt": "2026-11-11T14:00:00.000Z"
+    },
+    {
+      "id": "TXN-0111",
+      "customerId": "CUST-012",
+      "country": "US",
+      "channel": "card_present",
+      "merchant": "BREW & BEAN",
+      "mcc": "5814",
+      "amountCents": 6409,
+      "postedAt": "2026-11-07T15:00:00.000Z"
+    },
+    {
+      "id": "TXN-0112",
+      "customerId": "CUST-012",
+      "country": "US",
+      "channel": "card_present",
+      "merchant": "BREW & BEAN",
+      "mcc": "5814",
+      "amountCents": 4100,
+      "postedAt": "2026-11-18T09:00:00.000Z"
+    },
+    {
+      "id": "TXN-0113",
+      "customerId": "CUST-012",
+      "country": "US",
+      "channel": "card_present",
+      "merchant": "BREW & BEAN",
+      "mcc": "5814",
+      "amountCents": 7069,
+      "postedAt": "2026-11-02T16:00:00.000Z"
+    },
+    {
+      "id": "TXN-0114",
+      "customerId": "CUST-012",
+      "country": "US",
+      "channel": "recurring",
+      "deviceId": "dev-012-primary",
+      "ipCountry": "US",
+      "merchant": "LANGLEARN PLUS",
+      "mcc": "5968",
+      "amountCents": 2267,
+      "postedAt": "2026-10-20T00:00:00.000Z"
+    },
+    {
+      "id": "TXN-0115",
+      "customerId": "CUST-012",
+      "country": "US",
+      "channel": "recurring",
+      "deviceId": "dev-012-primary",
+      "ipCountry": "US",
+      "merchant": "LANGLEARN PLUS",
+      "mcc": "5968",
+      "amountCents": 2267,
+      "postedAt": "2026-09-20T00:00:00.000Z"
+    },
+    {
+      "id": "TXN-0116",
+      "customerId": "CUST-012",
+      "country": "US",
+      "channel": "recurring",
+      "deviceId": "dev-012-primary",
+      "ipCountry": "US",
+      "merchant": "LANGLEARN PLUS",
+      "mcc": "5968",
+      "amountCents": 2267,
+      "postedAt": "2026-08-21T00:00:00.000Z"
+    },
+    {
+      "id": "TXN-0117",
+      "customerId": "CUST-012",
+      "country": "US",
+      "channel": "recurring",
+      "deviceId": "dev-012-primary",
+      "ipCountry": "US",
+      "merchant": "LANGLEARN PLUS",
+      "mcc": "5968",
+      "amountCents": 2267,
+      "postedAt": "2026-11-20T00:00:00.000Z"
+    },
+    {
+      "id": "TXN-0118",
+      "customerId": "CUST-013",
+      "country": "US",
+      "channel": "card_present",
+      "merchant": "PAGETURN BOOKS",
+      "mcc": "5942",
+      "amountCents": 2808,
+      "postedAt": "2026-11-02T07:00:00.000Z"
+    },
+    {
+      "id": "TXN-0119",
+      "customerId": "CUST-013",
+      "country": "US",
+      "channel": "card_present",
+      "merchant": "BREW & BEAN",
+      "mcc": "5814",
+      "amountCents": 2997,
+      "postedAt": "2026-11-25T22:00:00.000Z"
+    },
+    {
+      "id": "TXN-0120",
+      "customerId": "CUST-013",
+      "country": "US",
+      "channel": "card_present",
+      "merchant": "BREW & BEAN",
+      "mcc": "5814",
+      "amountCents": 4381,
+      "postedAt": "2026-11-06T11:00:00.000Z"
+    },
+    {
+      "id": "TXN-0121",
+      "customerId": "CUST-013",
+      "country": "US",
+      "channel": "card_present",
+      "merchant": "METRO TRANSIT",
+      "mcc": "4111",
+      "amountCents": 3395,
+      "postedAt": "2026-11-11T19:00:00.000Z"
+    },
+    {
+      "id": "TXN-0122",
+      "customerId": "CUST-013",
+      "country": "US",
+      "channel": "card_present",
+      "merchant": "PAGETURN BOOKS",
+      "mcc": "5942",
+      "amountCents": 1988,
+      "postedAt": "2026-10-13T12:00:00.000Z"
+    },
+    {
+      "id": "TXN-0123",
+      "customerId": "CUST-013",
+      "country": "US",
+      "channel": "card_present",
+      "merchant": "BREW & BEAN",
+      "mcc": "5814",
+      "amountCents": 2019,
+      "postedAt": "2026-11-16T05:00:00.000Z"
+    },
+    {
+      "id": "TXN-0124",
+      "customerId": "CUST-013",
+      "country": "US",
+      "channel": "card_present",
+      "merchant": "PAGETURN BOOKS",
+      "mcc": "5942",
+      "amountCents": 4870,
+      "postedAt": "2026-11-11T04:00:00.000Z"
+    },
+    {
+      "id": "TXN-0125",
+      "customerId": "CUST-013",
+      "country": "US",
+      "channel": "recurring",
+      "deviceId": "dev-013-primary",
+      "ipCountry": "US",
+      "merchant": "FITLOOP PREMIUM",
+      "mcc": "5968",
+      "amountCents": 2443,
+      "postedAt": "2026-10-23T00:00:00.000Z"
+    },
+    {
+      "id": "TXN-0126",
+      "customerId": "CUST-013",
+      "country": "US",
+      "channel": "recurring",
+      "deviceId": "dev-013-primary",
+      "ipCountry": "US",
+      "merchant": "FITLOOP PREMIUM",
+      "mcc": "5968",
+      "amountCents": 2443,
+      "postedAt": "2026-09-23T00:00:00.000Z"
+    },
+    {
+      "id": "TXN-0127",
+      "customerId": "CUST-013",
+      "country": "US",
+      "channel": "recurring",
+      "deviceId": "dev-013-primary",
+      "ipCountry": "US",
+      "merchant": "FITLOOP PREMIUM",
+      "mcc": "5968",
+      "amountCents": 2443,
+      "postedAt": "2026-08-24T00:00:00.000Z"
+    },
+    {
+      "id": "TXN-0128",
+      "customerId": "CUST-013",
+      "country": "US",
+      "channel": "recurring",
+      "deviceId": "dev-013-primary",
+      "ipCountry": "US",
+      "merchant": "FITLOOP PREMIUM",
+      "mcc": "5968",
+      "amountCents": 2443,
+      "postedAt": "2026-07-25T00:00:00.000Z"
+    },
+    {
+      "id": "TXN-0129",
+      "customerId": "CUST-013",
+      "country": "US",
+      "channel": "recurring",
+      "deviceId": "dev-013-primary",
+      "ipCountry": "US",
+      "merchant": "FITLOOP PREMIUM",
+      "mcc": "5968",
+      "amountCents": 2443,
+      "postedAt": "2026-11-25T00:00:00.000Z"
+    },
+    {
+      "id": "TXN-0130",
+      "customerId": "CUST-014",
+      "country": "US",
+      "channel": "card_present",
+      "merchant": "BREW & BEAN",
+      "mcc": "5814",
+      "amountCents": 3615,
+      "postedAt": "2026-10-13T06:00:00.000Z"
+    },
+    {
+      "id": "TXN-0131",
+      "customerId": "CUST-014",
+      "country": "US",
+      "channel": "card_present",
+      "merchant": "FUELMART",
+      "mcc": "5541",
+      "amountCents": 4920,
+      "postedAt": "2026-10-15T07:00:00.000Z"
+    },
+    {
+      "id": "TXN-0132",
+      "customerId": "CUST-014",
+      "country": "US",
+      "channel": "card_present",
+      "merchant": "GREENLEAF PHARMACY",
+      "mcc": "5912",
+      "amountCents": 8603,
+      "postedAt": "2026-11-22T12:00:00.000Z"
+    },
+    {
+      "id": "TXN-0133",
+      "customerId": "CUST-014",
+      "country": "US",
+      "channel": "card_present",
+      "merchant": "METRO TRANSIT",
+      "mcc": "4111",
+      "amountCents": 9049,
+      "postedAt": "2026-10-23T07:00:00.000Z"
+    },
+    {
+      "id": "TXN-0134",
+      "customerId": "CUST-014",
+      "country": "US",
+      "channel": "card_present",
+      "merchant": "CORNER GROCER",
+      "mcc": "5411",
+      "amountCents": 1539,
+      "postedAt": "2026-10-25T19:00:00.000Z"
+    },
+    {
+      "id": "TXN-0135",
+      "customerId": "CUST-014",
+      "country": "US",
+      "channel": "card_present",
+      "merchant": "BREW & BEAN",
+      "mcc": "5814",
+      "amountCents": 6073,
+      "postedAt": "2026-10-11T00:00:00.000Z"
+    },
+    {
+      "id": "TXN-0136",
+      "customerId": "CUST-014",
+      "country": "US",
+      "channel": "card_present",
+      "merchant": "METRO TRANSIT",
+      "mcc": "4111",
+      "amountCents": 3006,
+      "postedAt": "2026-10-31T10:00:00.000Z"
+    },
+    {
+      "id": "TXN-0137",
+      "customerId": "CUST-014",
+      "country": "US",
+      "channel": "recurring",
+      "deviceId": "dev-014-primary",
+      "ipCountry": "US",
+      "merchant": "FITLOOP PREMIUM",
+      "mcc": "5968",
+      "amountCents": 2418,
+      "postedAt": "2026-10-23T00:00:00.000Z"
+    },
+    {
+      "id": "TXN-0138",
+      "customerId": "CUST-014",
+      "country": "US",
+      "channel": "recurring",
+      "deviceId": "dev-014-primary",
+      "ipCountry": "US",
+      "merchant": "FITLOOP PREMIUM",
+      "mcc": "5968",
+      "amountCents": 2418,
+      "postedAt": "2026-09-23T00:00:00.000Z"
+    },
+    {
+      "id": "TXN-0139",
+      "customerId": "CUST-014",
+      "country": "US",
+      "channel": "recurring",
+      "deviceId": "dev-014-primary",
+      "ipCountry": "US",
+      "merchant": "FITLOOP PREMIUM",
+      "mcc": "5968",
+      "amountCents": 2418,
+      "postedAt": "2026-08-24T00:00:00.000Z"
+    },
+    {
+      "id": "TXN-0140",
+      "customerId": "CUST-014",
+      "country": "US",
+      "channel": "recurring",
+      "deviceId": "dev-014-primary",
+      "ipCountry": "US",
+      "merchant": "FITLOOP PREMIUM",
+      "mcc": "5968",
+      "amountCents": 2418,
+      "postedAt": "2026-07-25T00:00:00.000Z"
+    },
+    {
+      "id": "TXN-0141",
+      "customerId": "CUST-014",
+      "country": "US",
+      "channel": "recurring",
+      "deviceId": "dev-014-primary",
+      "ipCountry": "US",
+      "merchant": "FITLOOP PREMIUM",
+      "mcc": "5968",
+      "amountCents": 2418,
+      "postedAt": "2026-11-23T00:00:00.000Z"
+    },
+    {
+      "id": "TXN-0142",
+      "customerId": "CUST-015",
+      "country": "US",
+      "channel": "card_present",
+      "merchant": "BREW & BEAN",
+      "mcc": "5814",
+      "amountCents": 4190,
+      "postedAt": "2026-11-04T23:00:00.000Z"
+    },
+    {
+      "id": "TXN-0143",
+      "customerId": "CUST-015",
+      "country": "US",
+      "channel": "card_present",
+      "merchant": "CORNER GROCER",
+      "mcc": "5411",
+      "amountCents": 9378,
+      "postedAt": "2026-10-21T00:00:00.000Z"
+    },
+    {
+      "id": "TXN-0144",
+      "customerId": "CUST-015",
+      "country": "US",
+      "channel": "card_present",
+      "merchant": "PAGETURN BOOKS",
+      "mcc": "5942",
+      "amountCents": 4343,
+      "postedAt": "2026-10-12T23:00:00.000Z"
+    },
+    {
+      "id": "TXN-0145",
+      "customerId": "CUST-015",
+      "country": "US",
+      "channel": "card_present",
+      "merchant": "GREENLEAF PHARMACY",
+      "mcc": "5912",
+      "amountCents": 4051,
+      "postedAt": "2026-11-04T17:00:00.000Z"
+    },
+    {
+      "id": "TXN-0146",
+      "customerId": "CUST-015",
+      "country": "US",
+      "channel": "card_present",
+      "merchant": "PAGETURN BOOKS",
+      "mcc": "5942",
+      "amountCents": 1335,
+      "postedAt": "2026-10-08T05:00:00.000Z"
+    },
+    {
+      "id": "TXN-0147",
+      "customerId": "CUST-015",
+      "country": "US",
+      "channel": "card_present",
+      "merchant": "PAGETURN BOOKS",
+      "mcc": "5942",
+      "amountCents": 1112,
+      "postedAt": "2026-11-08T21:00:00.000Z"
+    },
+    {
+      "id": "TXN-0148",
+      "customerId": "CUST-015",
+      "country": "US",
+      "channel": "card_present",
+      "merchant": "PAGETURN BOOKS",
+      "mcc": "5942",
+      "amountCents": 9080,
+      "postedAt": "2026-10-06T16:00:00.000Z"
+    },
+    {
+      "id": "TXN-0149",
+      "customerId": "CUST-015",
+      "country": "US",
+      "channel": "recurring",
+      "deviceId": "dev-015-primary",
+      "ipCountry": "US",
+      "merchant": "CLOUDVAULT STORAGE",
+      "mcc": "5968",
+      "amountCents": 914,
+      "postedAt": "2026-10-23T00:00:00.000Z"
+    },
+    {
+      "id": "TXN-0150",
+      "customerId": "CUST-015",
+      "country": "US",
+      "channel": "recurring",
+      "deviceId": "dev-015-primary",
+      "ipCountry": "US",
+      "merchant": "CLOUDVAULT STORAGE",
+      "mcc": "5968",
+      "amountCents": 914,
+      "postedAt": "2026-09-23T00:00:00.000Z"
+    },
+    {
+      "id": "TXN-0151",
+      "customerId": "CUST-015",
+      "country": "US",
+      "channel": "recurring",
+      "deviceId": "dev-015-primary",
+      "ipCountry": "US",
+      "merchant": "CLOUDVAULT STORAGE",
+      "mcc": "5968",
+      "amountCents": 914,
+      "postedAt": "2026-08-24T00:00:00.000Z"
+    },
+    {
+      "id": "TXN-0152",
+      "customerId": "CUST-015",
+      "country": "US",
+      "channel": "recurring",
+      "deviceId": "dev-015-primary",
+      "ipCountry": "US",
+      "merchant": "CLOUDVAULT STORAGE",
+      "mcc": "5968",
+      "amountCents": 914,
+      "postedAt": "2026-07-25T00:00:00.000Z"
+    },
+    {
+      "id": "TXN-0153",
+      "customerId": "CUST-015",
+      "country": "US",
+      "channel": "recurring",
+      "deviceId": "dev-015-primary",
+      "ipCountry": "US",
+      "merchant": "CLOUDVAULT STORAGE",
+      "mcc": "5968",
+      "amountCents": 914,
+      "postedAt": "2026-11-20T00:00:00.000Z"
+    },
+    {
+      "id": "TXN-0154",
+      "customerId": "CUST-016",
+      "country": "US",
+      "channel": "card_present",
+      "merchant": "FUELMART",
+      "mcc": "5541",
+      "amountCents": 5147,
+      "postedAt": "2026-11-02T05:00:00.000Z"
+    },
+    {
+      "id": "TXN-0155",
+      "customerId": "CUST-016",
+      "country": "US",
+      "channel": "card_present",
+      "merchant": "FUELMART",
+      "mcc": "5541",
+      "amountCents": 4353,
+      "postedAt": "2026-10-07T21:00:00.000Z"
+    },
+    {
+      "id": "TXN-0156",
+      "customerId": "CUST-016",
+      "country": "US",
+      "channel": "card_present",
+      "merchant": "CORNER GROCER",
+      "mcc": "5411",
+      "amountCents": 3304,
+      "postedAt": "2026-10-13T18:00:00.000Z"
+    },
+    {
+      "id": "TXN-0157",
+      "customerId": "CUST-016",
+      "country": "US",
+      "channel": "card_present",
+      "merchant": "GREENLEAF PHARMACY",
+      "mcc": "5912",
+      "amountCents": 1816,
+      "postedAt": "2026-10-20T22:00:00.000Z"
+    },
+    {
+      "id": "TXN-0158",
+      "customerId": "CUST-016",
+      "country": "US",
+      "channel": "card_present",
+      "merchant": "BREW & BEAN",
+      "mcc": "5814",
+      "amountCents": 3193,
+      "postedAt": "2026-10-06T15:00:00.000Z"
+    },
+    {
+      "id": "TXN-0159",
+      "customerId": "CUST-016",
+      "country": "US",
+      "channel": "card_present",
+      "merchant": "GREENLEAF PHARMACY",
+      "mcc": "5912",
+      "amountCents": 2766,
+      "postedAt": "2026-10-30T21:00:00.000Z"
+    },
+    {
+      "id": "TXN-0160",
+      "customerId": "CUST-016",
+      "country": "US",
+      "channel": "card_present",
+      "merchant": "GREENLEAF PHARMACY",
+      "mcc": "5912",
+      "amountCents": 6917,
+      "postedAt": "2026-10-24T20:00:00.000Z"
+    },
+    {
+      "id": "TXN-0161",
+      "customerId": "CUST-016",
+      "country": "US",
+      "channel": "card_not_present",
+      "deviceId": "dev-016-primary",
+      "ipCountry": "US",
+      "merchant": "QUICKCART MARKET",
+      "mcc": "5732",
+      "amountCents": 29460,
+      "postedAt": "2026-11-08T00:00:00.000Z"
+    },
+    {
+      "id": "TXN-0162",
+      "customerId": "CUST-017",
+      "country": "US",
+      "channel": "card_present",
+      "merchant": "CORNER GROCER",
+      "mcc": "5411",
+      "amountCents": 5657,
+      "postedAt": "2026-11-16T06:00:00.000Z"
+    },
+    {
+      "id": "TXN-0163",
+      "customerId": "CUST-017",
+      "country": "US",
+      "channel": "card_present",
+      "merchant": "PAGETURN BOOKS",
+      "mcc": "5942",
+      "amountCents": 7331,
+      "postedAt": "2026-10-20T04:00:00.000Z"
+    },
+    {
+      "id": "TXN-0164",
+      "customerId": "CUST-017",
+      "country": "US",
+      "channel": "card_present",
+      "merchant": "CORNER GROCER",
+      "mcc": "5411",
+      "amountCents": 4386,
+      "postedAt": "2026-11-10T23:00:00.000Z"
+    },
+    {
+      "id": "TXN-0165",
+      "customerId": "CUST-017",
+      "country": "US",
+      "channel": "card_present",
+      "merchant": "METRO TRANSIT",
+      "mcc": "4111",
+      "amountCents": 7665,
+      "postedAt": "2026-10-13T08:00:00.000Z"
+    },
+    {
+      "id": "TXN-0166",
+      "customerId": "CUST-017",
+      "country": "US",
+      "channel": "card_present",
+      "merchant": "BREW & BEAN",
+      "mcc": "5814",
+      "amountCents": 8938,
+      "postedAt": "2026-11-28T00:00:00.000Z"
+    },
+    {
+      "id": "TXN-0167",
+      "customerId": "CUST-017",
+      "country": "US",
+      "channel": "card_present",
+      "merchant": "METRO TRANSIT",
+      "mcc": "4111",
+      "amountCents": 2374,
+      "postedAt": "2026-11-15T07:00:00.000Z"
+    },
+    {
+      "id": "TXN-0168",
+      "customerId": "CUST-017",
+      "country": "US",
+      "channel": "card_present",
+      "merchant": "CORNER GROCER",
+      "mcc": "5411",
+      "amountCents": 6665,
+      "postedAt": "2026-11-25T10:00:00.000Z"
+    },
+    {
+      "id": "TXN-0169",
+      "customerId": "CUST-017",
+      "country": "US",
+      "channel": "card_not_present",
+      "deviceId": "dev-017-primary",
+      "ipCountry": "US",
+      "merchant": "SNEAKERVAULT",
+      "mcc": "5732",
+      "amountCents": 30999,
+      "postedAt": "2026-11-08T00:00:00.000Z"
+    },
+    {
+      "id": "TXN-0170",
+      "customerId": "CUST-018",
+      "country": "US",
+      "channel": "card_present",
+      "merchant": "GREENLEAF PHARMACY",
+      "mcc": "5912",
+      "amountCents": 4702,
+      "postedAt": "2026-10-19T12:00:00.000Z"
+    },
+    {
+      "id": "TXN-0171",
+      "customerId": "CUST-018",
+      "country": "US",
+      "channel": "card_present",
+      "merchant": "PAGETURN BOOKS",
+      "mcc": "5942",
+      "amountCents": 7094,
+      "postedAt": "2026-11-16T06:00:00.000Z"
+    },
+    {
+      "id": "TXN-0172",
+      "customerId": "CUST-018",
+      "country": "US",
+      "channel": "card_present",
+      "merchant": "FUELMART",
+      "mcc": "5541",
+      "amountCents": 8817,
+      "postedAt": "2026-10-11T15:00:00.000Z"
+    },
+    {
+      "id": "TXN-0173",
+      "customerId": "CUST-018",
+      "country": "US",
+      "channel": "card_present",
+      "merchant": "PAGETURN BOOKS",
+      "mcc": "5942",
+      "amountCents": 4761,
+      "postedAt": "2026-10-11T19:00:00.000Z"
+    },
+    {
+      "id": "TXN-0174",
+      "customerId": "CUST-018",
+      "country": "US",
+      "channel": "card_present",
+      "merchant": "PAGETURN BOOKS",
+      "mcc": "5942",
+      "amountCents": 7122,
+      "postedAt": "2026-11-25T06:00:00.000Z"
+    },
+    {
+      "id": "TXN-0175",
+      "customerId": "CUST-018",
+      "country": "US",
+      "channel": "card_present",
+      "merchant": "METRO TRANSIT",
+      "mcc": "4111",
+      "amountCents": 8629,
+      "postedAt": "2026-10-08T13:00:00.000Z"
+    },
+    {
+      "id": "TXN-0176",
+      "customerId": "CUST-018",
+      "country": "US",
+      "channel": "card_present",
+      "merchant": "BREW & BEAN",
+      "mcc": "5814",
+      "amountCents": 5117,
+      "postedAt": "2026-11-12T15:00:00.000Z"
+    },
+    {
+      "id": "TXN-0177",
+      "customerId": "CUST-018",
+      "country": "US",
+      "channel": "card_not_present",
+      "deviceId": "dev-018-primary",
+      "ipCountry": "US",
+      "merchant": "QUICKCART MARKET",
+      "mcc": "5732",
+      "amountCents": 16500,
+      "postedAt": "2026-11-12T00:00:00.000Z"
+    },
+    {
+      "id": "TXN-0178",
+      "customerId": "CUST-019",
+      "country": "US",
+      "channel": "card_present",
+      "merchant": "PAGETURN BOOKS",
+      "mcc": "5942",
+      "amountCents": 2274,
+      "postedAt": "2026-11-07T20:00:00.000Z"
+    },
+    {
+      "id": "TXN-0179",
+      "customerId": "CUST-019",
+      "country": "US",
+      "channel": "card_present",
+      "merchant": "PAGETURN BOOKS",
+      "mcc": "5942",
+      "amountCents": 1449,
+      "postedAt": "2026-10-15T00:00:00.000Z"
+    },
+    {
+      "id": "TXN-0180",
+      "customerId": "CUST-019",
+      "country": "US",
+      "channel": "card_present",
+      "merchant": "METRO TRANSIT",
+      "mcc": "4111",
+      "amountCents": 4969,
+      "postedAt": "2026-10-13T23:00:00.000Z"
+    },
+    {
+      "id": "TXN-0181",
+      "customerId": "CUST-019",
+      "country": "US",
+      "channel": "card_present",
+      "merchant": "METRO TRANSIT",
+      "mcc": "4111",
+      "amountCents": 7937,
+      "postedAt": "2026-11-02T20:00:00.000Z"
+    },
+    {
+      "id": "TXN-0182",
+      "customerId": "CUST-019",
+      "country": "US",
+      "channel": "card_present",
+      "merchant": "FUELMART",
+      "mcc": "5541",
+      "amountCents": 3406,
+      "postedAt": "2026-10-25T08:00:00.000Z"
+    },
+    {
+      "id": "TXN-0183",
+      "customerId": "CUST-019",
+      "country": "US",
+      "channel": "card_present",
+      "merchant": "BREW & BEAN",
+      "mcc": "5814",
+      "amountCents": 833,
+      "postedAt": "2026-10-23T04:00:00.000Z"
+    },
+    {
+      "id": "TXN-0184",
+      "customerId": "CUST-019",
+      "country": "US",
+      "channel": "card_present",
+      "merchant": "CORNER GROCER",
+      "mcc": "5411",
+      "amountCents": 4349,
+      "postedAt": "2026-11-27T16:00:00.000Z"
+    },
+    {
+      "id": "TXN-0185",
+      "customerId": "CUST-019",
+      "country": "US",
+      "channel": "card_not_present",
+      "deviceId": "dev-019-primary",
+      "ipCountry": "US",
+      "merchant": "LUXE-DEALS.CO",
+      "mcc": "5732",
+      "amountCents": 29655,
+      "postedAt": "2026-10-30T00:00:00.000Z"
+    },
+    {
+      "id": "TXN-0186",
+      "customerId": "CUST-020",
+      "country": "US",
+      "channel": "card_present",
+      "merchant": "CORNER GROCER",
+      "mcc": "5411",
+      "amountCents": 9169,
+      "postedAt": "2026-10-17T12:00:00.000Z"
+    },
+    {
+      "id": "TXN-0187",
+      "customerId": "CUST-020",
+      "country": "US",
+      "channel": "card_present",
+      "merchant": "FUELMART",
+      "mcc": "5541",
+      "amountCents": 6587,
+      "postedAt": "2026-11-01T21:00:00.000Z"
+    },
+    {
+      "id": "TXN-0188",
+      "customerId": "CUST-020",
+      "country": "US",
+      "channel": "card_present",
+      "merchant": "METRO TRANSIT",
+      "mcc": "4111",
+      "amountCents": 4348,
+      "postedAt": "2026-11-15T07:00:00.000Z"
+    },
+    {
+      "id": "TXN-0189",
+      "customerId": "CUST-020",
+      "country": "US",
+      "channel": "card_present",
+      "merchant": "PAGETURN BOOKS",
+      "mcc": "5942",
+      "amountCents": 769,
+      "postedAt": "2026-11-07T16:00:00.000Z"
+    },
+    {
+      "id": "TXN-0190",
+      "customerId": "CUST-020",
+      "country": "US",
+      "channel": "card_present",
+      "merchant": "METRO TRANSIT",
+      "mcc": "4111",
+      "amountCents": 2678,
+      "postedAt": "2026-11-28T08:00:00.000Z"
+    },
+    {
+      "id": "TXN-0191",
+      "customerId": "CUST-020",
+      "country": "US",
+      "channel": "card_present",
+      "merchant": "BREW & BEAN",
+      "mcc": "5814",
+      "amountCents": 4366,
+      "postedAt": "2026-11-18T21:00:00.000Z"
+    },
+    {
+      "id": "TXN-0192",
+      "customerId": "CUST-020",
+      "country": "US",
+      "channel": "card_present",
+      "merchant": "GREENLEAF PHARMACY",
+      "mcc": "5912",
+      "amountCents": 3637,
+      "postedAt": "2026-11-26T05:00:00.000Z"
+    },
+    {
+      "id": "TXN-0193",
+      "customerId": "CUST-020",
+      "country": "US",
+      "channel": "card_not_present",
+      "deviceId": "dev-020-primary",
+      "ipCountry": "US",
+      "merchant": "SNEAKERVAULT",
+      "mcc": "5732",
+      "amountCents": 13277,
+      "postedAt": "2026-11-05T00:00:00.000Z"
+    },
+    {
+      "id": "TXN-0194",
+      "customerId": "CUST-021",
+      "country": "US",
+      "channel": "card_present",
+      "merchant": "METRO TRANSIT",
+      "mcc": "4111",
+      "amountCents": 530,
+      "postedAt": "2026-10-27T04:00:00.000Z"
+    },
+    {
+      "id": "TXN-0195",
+      "customerId": "CUST-021",
+      "country": "US",
+      "channel": "card_present",
+      "merchant": "GREENLEAF PHARMACY",
+      "mcc": "5912",
+      "amountCents": 9227,
+      "postedAt": "2026-10-06T23:00:00.000Z"
+    },
+    {
+      "id": "TXN-0196",
+      "customerId": "CUST-021",
+      "country": "US",
+      "channel": "card_present",
+      "merchant": "BREW & BEAN",
+      "mcc": "5814",
+      "amountCents": 6619,
+      "postedAt": "2026-10-17T22:00:00.000Z"
+    },
+    {
+      "id": "TXN-0197",
+      "customerId": "CUST-021",
+      "country": "US",
+      "channel": "card_present",
+      "merchant": "PAGETURN BOOKS",
+      "mcc": "5942",
+      "amountCents": 3377,
+      "postedAt": "2026-10-13T17:00:00.000Z"
+    },
+    {
+      "id": "TXN-0198",
+      "customerId": "CUST-021",
+      "country": "US",
+      "channel": "card_present",
+      "merchant": "CORNER GROCER",
+      "mcc": "5411",
+      "amountCents": 2488,
+      "postedAt": "2026-11-25T13:00:00.000Z"
+    },
+    {
+      "id": "TXN-0199",
+      "customerId": "CUST-021",
+      "country": "US",
+      "channel": "card_present",
+      "merchant": "BREW & BEAN",
+      "mcc": "5814",
+      "amountCents": 1575,
+      "postedAt": "2026-10-31T00:00:00.000Z"
+    },
+    {
+      "id": "TXN-0200",
+      "customerId": "CUST-021",
+      "country": "US",
+      "channel": "card_present",
+      "merchant": "FUELMART",
+      "mcc": "5541",
+      "amountCents": 7555,
+      "postedAt": "2026-10-07T13:00:00.000Z"
+    },
+    {
+      "id": "TXN-0201",
+      "customerId": "CUST-021",
+      "country": "US",
+      "channel": "card_not_present",
+      "deviceId": "dev-021-primary",
+      "ipCountry": "US",
+      "merchant": "QUICKCART MARKET",
+      "mcc": "5732",
+      "amountCents": 24045,
+      "postedAt": "2026-11-06T00:00:00.000Z"
+    },
+    {
+      "id": "TXN-0202",
+      "customerId": "CUST-022",
+      "country": "US",
+      "channel": "card_present",
+      "merchant": "METRO TRANSIT",
+      "mcc": "4111",
+      "amountCents": 8606,
+      "postedAt": "2026-11-11T10:00:00.000Z"
+    },
+    {
+      "id": "TXN-0203",
+      "customerId": "CUST-022",
+      "country": "US",
+      "channel": "card_present",
+      "merchant": "PAGETURN BOOKS",
+      "mcc": "5942",
+      "amountCents": 1646,
+      "postedAt": "2026-11-08T18:00:00.000Z"
+    },
+    {
+      "id": "TXN-0204",
+      "customerId": "CUST-022",
+      "country": "US",
+      "channel": "card_present",
+      "merchant": "FUELMART",
+      "mcc": "5541",
+      "amountCents": 527,
+      "postedAt": "2026-11-04T06:00:00.000Z"
+    },
+    {
+      "id": "TXN-0205",
+      "customerId": "CUST-022",
+      "country": "US",
+      "channel": "card_present",
+      "merchant": "METRO TRANSIT",
+      "mcc": "4111",
+      "amountCents": 2185,
+      "postedAt": "2026-11-26T07:00:00.000Z"
+    },
+    {
+      "id": "TXN-0206",
+      "customerId": "CUST-022",
+      "country": "US",
+      "channel": "card_present",
+      "merchant": "PAGETURN BOOKS",
+      "mcc": "5942",
+      "amountCents": 3021,
+      "postedAt": "2026-11-22T05:00:00.000Z"
+    },
+    {
+      "id": "TXN-0207",
+      "customerId": "CUST-022",
+      "country": "US",
+      "channel": "card_present",
+      "merchant": "CORNER GROCER",
+      "mcc": "5411",
+      "amountCents": 6330,
+      "postedAt": "2026-10-15T14:00:00.000Z"
+    },
+    {
+      "id": "TXN-0208",
+      "customerId": "CUST-022",
+      "country": "US",
+      "channel": "card_present",
+      "merchant": "CORNER GROCER",
+      "mcc": "5411",
+      "amountCents": 7645,
+      "postedAt": "2026-11-16T04:00:00.000Z"
+    },
+    {
+      "id": "TXN-0209",
+      "customerId": "CUST-022",
+      "country": "US",
+      "channel": "card_not_present",
+      "deviceId": "dev-unknown-2455",
+      "ipCountry": "BR",
+      "merchant": "LUXE-DEALS.CO",
+      "mcc": "5732",
+      "amountCents": 564584,
+      "postedAt": "2026-11-29T22:00:00.000Z"
+    },
+    {
+      "id": "TXN-0210",
+      "customerId": "CUST-022",
+      "country": "US",
+      "channel": "card_not_present",
+      "deviceId": "dev-unknown-6392",
+      "ipCountry": "RO",
+      "merchant": "GIFTCARD EXPRESS",
+      "mcc": "5732",
+      "amountCents": 278783,
+      "postedAt": "2026-11-29T23:00:00.000Z"
+    },
+    {
+      "id": "TXN-0211",
+      "customerId": "CUST-022",
+      "country": "US",
+      "channel": "card_not_present",
+      "deviceId": "dev-unknown-2183",
+      "ipCountry": "ID",
+      "merchant": "ELECTROHUB DIRECT",
+      "mcc": "5732",
+      "amountCents": 183864,
+      "postedAt": "2026-11-30T00:00:00.000Z"
+    },
+    {
+      "id": "TXN-0212",
+      "customerId": "CUST-022",
+      "country": "US",
+      "channel": "card_not_present",
+      "deviceId": "dev-unknown-7573",
+      "ipCountry": "BR",
+      "merchant": "GIFTCARD EXPRESS",
+      "mcc": "5732",
+      "amountCents": 62821,
+      "postedAt": "2026-11-30T01:00:00.000Z"
+    },
+    {
+      "id": "TXN-0213",
+      "customerId": "CUST-023",
+      "country": "US",
+      "channel": "card_present",
+      "merchant": "CORNER GROCER",
+      "mcc": "5411",
+      "amountCents": 8293,
+      "postedAt": "2026-11-04T00:00:00.000Z"
+    },
+    {
+      "id": "TXN-0214",
+      "customerId": "CUST-023",
+      "country": "US",
+      "channel": "card_present",
+      "merchant": "CORNER GROCER",
+      "mcc": "5411",
+      "amountCents": 7147,
+      "postedAt": "2026-11-05T15:00:00.000Z"
+    },
+    {
+      "id": "TXN-0215",
+      "customerId": "CUST-023",
+      "country": "US",
+      "channel": "card_present",
+      "merchant": "METRO TRANSIT",
+      "mcc": "4111",
+      "amountCents": 3989,
+      "postedAt": "2026-11-02T18:00:00.000Z"
+    },
+    {
+      "id": "TXN-0216",
+      "customerId": "CUST-023",
+      "country": "US",
+      "channel": "card_present",
+      "merchant": "METRO TRANSIT",
+      "mcc": "4111",
+      "amountCents": 8645,
+      "postedAt": "2026-11-20T19:00:00.000Z"
+    },
+    {
+      "id": "TXN-0217",
+      "customerId": "CUST-023",
+      "country": "US",
+      "channel": "card_present",
+      "merchant": "BREW & BEAN",
+      "mcc": "5814",
+      "amountCents": 7215,
+      "postedAt": "2026-11-14T09:00:00.000Z"
+    },
+    {
+      "id": "TXN-0218",
+      "customerId": "CUST-023",
+      "country": "US",
+      "channel": "card_present",
+      "merchant": "PAGETURN BOOKS",
+      "mcc": "5942",
+      "amountCents": 1235,
+      "postedAt": "2026-10-15T22:00:00.000Z"
+    },
+    {
+      "id": "TXN-0219",
+      "customerId": "CUST-023",
+      "country": "US",
+      "channel": "card_present",
+      "merchant": "GREENLEAF PHARMACY",
+      "mcc": "5912",
+      "amountCents": 7962,
+      "postedAt": "2026-10-24T18:00:00.000Z"
+    },
+    {
+      "id": "TXN-0220",
+      "customerId": "CUST-023",
+      "country": "US",
+      "channel": "card_not_present",
+      "deviceId": "dev-unknown-3125",
+      "ipCountry": "NG",
+      "merchant": "ELECTROHUB DIRECT",
+      "mcc": "5732",
+      "amountCents": 270634,
+      "postedAt": "2026-11-30T05:00:00.000Z"
+    },
+    {
+      "id": "TXN-0221",
+      "customerId": "CUST-023",
+      "country": "US",
+      "channel": "card_not_present",
+      "deviceId": "dev-unknown-9563",
+      "ipCountry": "VN",
+      "merchant": "LUXE-DEALS.CO",
+      "mcc": "5732",
+      "amountCents": 260202,
+      "postedAt": "2026-11-30T06:00:00.000Z"
+    },
+    {
+      "id": "TXN-0222",
+      "customerId": "CUST-023",
+      "country": "US",
+      "channel": "card_not_present",
+      "deviceId": "dev-unknown-5207",
+      "ipCountry": "BR",
+      "merchant": "GIFTCARD EXPRESS",
+      "mcc": "5732",
+      "amountCents": 109248,
+      "postedAt": "2026-11-30T07:00:00.000Z"
+    },
+    {
+      "id": "TXN-0223",
+      "customerId": "CUST-023",
+      "country": "US",
+      "channel": "card_not_present",
+      "deviceId": "dev-unknown-4239",
+      "ipCountry": "NG",
+      "merchant": "LUXE-DEALS.CO",
+      "mcc": "5732",
+      "amountCents": 133163,
+      "postedAt": "2026-11-30T08:00:00.000Z"
+    },
+    {
+      "id": "TXN-0224",
+      "customerId": "CUST-024",
+      "country": "US",
+      "channel": "card_present",
+      "merchant": "GREENLEAF PHARMACY",
+      "mcc": "5912",
+      "amountCents": 6657,
+      "postedAt": "2026-10-17T23:00:00.000Z"
+    },
+    {
+      "id": "TXN-0225",
+      "customerId": "CUST-024",
+      "country": "US",
+      "channel": "card_present",
+      "merchant": "FUELMART",
+      "mcc": "5541",
+      "amountCents": 2664,
+      "postedAt": "2026-10-12T22:00:00.000Z"
+    },
+    {
+      "id": "TXN-0226",
+      "customerId": "CUST-024",
+      "country": "US",
+      "channel": "card_present",
+      "merchant": "BREW & BEAN",
+      "mcc": "5814",
+      "amountCents": 8761,
+      "postedAt": "2026-11-21T06:00:00.000Z"
+    },
+    {
+      "id": "TXN-0227",
+      "customerId": "CUST-024",
+      "country": "US",
+      "channel": "card_present",
+      "merchant": "FUELMART",
+      "mcc": "5541",
+      "amountCents": 8035,
+      "postedAt": "2026-10-07T19:00:00.000Z"
+    },
+    {
+      "id": "TXN-0228",
+      "customerId": "CUST-024",
+      "country": "US",
+      "channel": "card_present",
+      "merchant": "GREENLEAF PHARMACY",
+      "mcc": "5912",
+      "amountCents": 7470,
+      "postedAt": "2026-11-19T12:00:00.000Z"
+    },
+    {
+      "id": "TXN-0229",
+      "customerId": "CUST-024",
+      "country": "US",
+      "channel": "card_present",
+      "merchant": "PAGETURN BOOKS",
+      "mcc": "5942",
+      "amountCents": 4398,
+      "postedAt": "2026-10-11T23:00:00.000Z"
+    },
+    {
+      "id": "TXN-0230",
+      "customerId": "CUST-024",
+      "country": "US",
+      "channel": "card_present",
+      "merchant": "CORNER GROCER",
+      "mcc": "5411",
+      "amountCents": 6799,
+      "postedAt": "2026-11-28T08:00:00.000Z"
+    },
+    {
+      "id": "TXN-0231",
+      "customerId": "CUST-024",
+      "country": "US",
+      "channel": "card_not_present",
+      "deviceId": "dev-unknown-9050",
+      "ipCountry": "NG",
+      "merchant": "LUXE-DEALS.CO",
+      "mcc": "5732",
+      "amountCents": 533523,
+      "postedAt": "2026-11-30T06:00:00.000Z"
+    },
+    {
+      "id": "TXN-0232",
+      "customerId": "CUST-024",
+      "country": "US",
+      "channel": "card_not_present",
+      "deviceId": "dev-unknown-3971",
+      "ipCountry": "RO",
+      "merchant": "GIFTCARD EXPRESS",
+      "mcc": "5732",
+      "amountCents": 169016,
+      "postedAt": "2026-11-30T07:00:00.000Z"
+    },
+    {
+      "id": "TXN-0233",
+      "customerId": "CUST-024",
+      "country": "US",
+      "channel": "card_not_present",
+      "deviceId": "dev-unknown-2804",
+      "ipCountry": "ID",
+      "merchant": "GIFTCARD EXPRESS",
+      "mcc": "5732",
+      "amountCents": 84533,
+      "postedAt": "2026-11-30T08:00:00.000Z"
+    },
+    {
+      "id": "TXN-0234",
+      "customerId": "CUST-025",
+      "country": "US",
+      "channel": "card_present",
+      "merchant": "FUELMART",
+      "mcc": "5541",
+      "amountCents": 5033,
+      "postedAt": "2026-11-07T08:00:00.000Z"
+    },
+    {
+      "id": "TXN-0235",
+      "customerId": "CUST-025",
+      "country": "US",
+      "channel": "card_present",
+      "merchant": "CORNER GROCER",
+      "mcc": "5411",
+      "amountCents": 1690,
+      "postedAt": "2026-11-19T06:00:00.000Z"
+    },
+    {
+      "id": "TXN-0236",
+      "customerId": "CUST-025",
+      "country": "US",
+      "channel": "card_present",
+      "merchant": "FUELMART",
+      "mcc": "5541",
+      "amountCents": 4907,
+      "postedAt": "2026-10-29T08:00:00.000Z"
+    },
+    {
+      "id": "TXN-0237",
+      "customerId": "CUST-025",
+      "country": "US",
+      "channel": "card_present",
+      "merchant": "BREW & BEAN",
+      "mcc": "5814",
+      "amountCents": 3922,
+      "postedAt": "2026-11-05T07:00:00.000Z"
+    },
+    {
+      "id": "TXN-0238",
+      "customerId": "CUST-025",
+      "country": "US",
+      "channel": "card_present",
+      "merchant": "CORNER GROCER",
+      "mcc": "5411",
+      "amountCents": 4076,
+      "postedAt": "2026-11-01T14:00:00.000Z"
+    },
+    {
+      "id": "TXN-0239",
+      "customerId": "CUST-025",
+      "country": "US",
+      "channel": "card_present",
+      "merchant": "BREW & BEAN",
+      "mcc": "5814",
+      "amountCents": 5765,
+      "postedAt": "2026-10-10T00:00:00.000Z"
+    },
+    {
+      "id": "TXN-0240",
+      "customerId": "CUST-025",
+      "country": "US",
+      "channel": "card_present",
+      "merchant": "PAGETURN BOOKS",
+      "mcc": "5942",
+      "amountCents": 5242,
+      "postedAt": "2026-10-29T05:00:00.000Z"
+    },
+    {
+      "id": "TXN-0241",
+      "customerId": "CUST-025",
+      "country": "US",
+      "channel": "card_not_present",
+      "deviceId": "dev-025-primary",
+      "ipCountry": "US",
+      "merchant": "GADGETZONE ONLINE",
+      "mcc": "5732",
+      "amountCents": 9712,
+      "postedAt": "2026-07-22T00:00:00.000Z"
+    },
+    {
+      "id": "TXN-0242",
+      "customerId": "CUST-026",
+      "country": "US",
+      "channel": "card_present",
+      "merchant": "PAGETURN BOOKS",
+      "mcc": "5942",
+      "amountCents": 7840,
+      "postedAt": "2026-10-09T17:00:00.000Z"
+    },
+    {
+      "id": "TXN-0243",
+      "customerId": "CUST-026",
+      "country": "US",
+      "channel": "card_present",
+      "merchant": "PAGETURN BOOKS",
+      "mcc": "5942",
+      "amountCents": 3176,
+      "postedAt": "2026-11-09T13:00:00.000Z"
+    },
+    {
+      "id": "TXN-0244",
+      "customerId": "CUST-026",
+      "country": "US",
+      "channel": "card_present",
+      "merchant": "PAGETURN BOOKS",
+      "mcc": "5942",
+      "amountCents": 6426,
+      "postedAt": "2026-11-14T11:00:00.000Z"
+    },
+    {
+      "id": "TXN-0245",
+      "customerId": "CUST-026",
+      "country": "US",
+      "channel": "card_present",
+      "merchant": "CORNER GROCER",
+      "mcc": "5411",
+      "amountCents": 6421,
+      "postedAt": "2026-11-05T14:00:00.000Z"
+    },
+    {
+      "id": "TXN-0246",
+      "customerId": "CUST-026",
+      "country": "US",
+      "channel": "card_present",
+      "merchant": "GREENLEAF PHARMACY",
+      "mcc": "5912",
+      "amountCents": 5559,
+      "postedAt": "2026-11-03T10:00:00.000Z"
+    },
+    {
+      "id": "TXN-0247",
+      "customerId": "CUST-026",
+      "country": "US",
+      "channel": "card_present",
+      "merchant": "FUELMART",
+      "mcc": "5541",
+      "amountCents": 8441,
+      "postedAt": "2026-11-10T17:00:00.000Z"
+    },
+    {
+      "id": "TXN-0248",
+      "customerId": "CUST-026",
+      "country": "US",
+      "channel": "card_present",
+      "merchant": "BREW & BEAN",
+      "mcc": "5814",
+      "amountCents": 1449,
+      "postedAt": "2026-11-25T18:00:00.000Z"
+    },
+    {
+      "id": "TXN-0249",
+      "customerId": "CUST-026",
+      "country": "US",
+      "channel": "card_not_present",
+      "deviceId": "dev-026-primary",
+      "ipCountry": "US",
+      "merchant": "SNEAKERVAULT",
+      "mcc": "5732",
+      "amountCents": 20484,
+      "postedAt": "2026-07-22T00:00:00.000Z"
+    },
+    {
+      "id": "TXN-0250",
+      "customerId": "CUST-027",
+      "country": "US",
+      "channel": "card_present",
+      "merchant": "BREW & BEAN",
+      "mcc": "5814",
+      "amountCents": 9385,
+      "postedAt": "2026-10-11T00:00:00.000Z"
+    },
+    {
+      "id": "TXN-0251",
+      "customerId": "CUST-027",
+      "country": "US",
+      "channel": "card_present",
+      "merchant": "FUELMART",
+      "mcc": "5541",
+      "amountCents": 881,
+      "postedAt": "2026-11-04T17:00:00.000Z"
+    },
+    {
+      "id": "TXN-0252",
+      "customerId": "CUST-027",
+      "country": "US",
+      "channel": "card_present",
+      "merchant": "PAGETURN BOOKS",
+      "mcc": "5942",
+      "amountCents": 3064,
+      "postedAt": "2026-11-21T19:00:00.000Z"
+    },
+    {
+      "id": "TXN-0253",
+      "customerId": "CUST-027",
+      "country": "US",
+      "channel": "card_present",
+      "merchant": "FUELMART",
+      "mcc": "5541",
+      "amountCents": 5749,
+      "postedAt": "2026-10-24T15:00:00.000Z"
+    },
+    {
+      "id": "TXN-0254",
+      "customerId": "CUST-027",
+      "country": "US",
+      "channel": "card_present",
+      "merchant": "PAGETURN BOOKS",
+      "mcc": "5942",
+      "amountCents": 3747,
+      "postedAt": "2026-11-20T14:00:00.000Z"
+    },
+    {
+      "id": "TXN-0255",
+      "customerId": "CUST-027",
+      "country": "US",
+      "channel": "card_present",
+      "merchant": "FUELMART",
+      "mcc": "5541",
+      "amountCents": 806,
+      "postedAt": "2026-10-28T21:00:00.000Z"
+    },
+    {
+      "id": "TXN-0256",
+      "customerId": "CUST-027",
+      "country": "US",
+      "channel": "card_present",
+      "merchant": "CORNER GROCER",
+      "mcc": "5411",
+      "amountCents": 5752,
+      "postedAt": "2026-10-21T06:00:00.000Z"
+    },
+    {
+      "id": "TXN-0257",
+      "customerId": "CUST-027",
+      "country": "US",
+      "channel": "card_not_present",
+      "deviceId": "dev-027-primary",
+      "ipCountry": "US",
+      "merchant": "GADGETZONE ONLINE",
+      "mcc": "5732",
+      "amountCents": 5349,
+      "postedAt": "2026-07-28T00:00:00.000Z"
+    },
+    {
+      "id": "TXN-0258",
+      "customerId": "CUST-028",
+      "country": "US",
+      "channel": "card_present",
+      "merchant": "FUELMART",
+      "mcc": "5541",
+      "amountCents": 4793,
+      "postedAt": "2026-10-24T08:00:00.000Z"
+    },
+    {
+      "id": "TXN-0259",
+      "customerId": "CUST-028",
+      "country": "US",
+      "channel": "card_present",
+      "merchant": "CORNER GROCER",
+      "mcc": "5411",
+      "amountCents": 2908,
+      "postedAt": "2026-10-07T06:00:00.000Z"
+    },
+    {
+      "id": "TXN-0260",
+      "customerId": "CUST-028",
+      "country": "US",
+      "channel": "card_present",
+      "merchant": "FUELMART",
+      "mcc": "5541",
+      "amountCents": 9244,
+      "postedAt": "2026-10-06T19:00:00.000Z"
+    },
+    {
+      "id": "TXN-0261",
+      "customerId": "CUST-028",
+      "country": "US",
+      "channel": "card_present",
+      "merchant": "CORNER GROCER",
+      "mcc": "5411",
+      "amountCents": 3416,
+      "postedAt": "2026-10-09T21:00:00.000Z"
+    },
+    {
+      "id": "TXN-0262",
+      "customerId": "CUST-028",
+      "country": "US",
+      "channel": "card_present",
+      "merchant": "GREENLEAF PHARMACY",
+      "mcc": "5912",
+      "amountCents": 4231,
+      "postedAt": "2026-11-01T09:00:00.000Z"
+    },
+    {
+      "id": "TXN-0263",
+      "customerId": "CUST-028",
+      "country": "US",
+      "channel": "card_present",
+      "merchant": "BREW & BEAN",
+      "mcc": "5814",
+      "amountCents": 8854,
+      "postedAt": "2026-11-07T22:00:00.000Z"
+    },
+    {
+      "id": "TXN-0264",
+      "customerId": "CUST-028",
+      "country": "US",
+      "channel": "card_present",
+      "merchant": "BREW & BEAN",
+      "mcc": "5814",
+      "amountCents": 4381,
+      "postedAt": "2026-11-01T18:00:00.000Z"
+    },
+    {
+      "id": "TXN-0265",
+      "customerId": "CUST-028",
+      "country": "US",
+      "channel": "atm",
+      "merchant": "ATM WITHDRAWAL #6674",
+      "mcc": "6011",
+      "amountCents": 50000,
+      "postedAt": "2026-11-29T00:00:00.000Z"
+    },
+    {
+      "id": "TXN-0266",
+      "customerId": "CUST-029",
+      "country": "US",
+      "channel": "card_present",
+      "merchant": "FUELMART",
+      "mcc": "5541",
+      "amountCents": 7690,
+      "postedAt": "2026-10-26T04:00:00.000Z"
+    },
+    {
+      "id": "TXN-0267",
+      "customerId": "CUST-029",
+      "country": "US",
+      "channel": "card_present",
+      "merchant": "METRO TRANSIT",
+      "mcc": "4111",
+      "amountCents": 7928,
+      "postedAt": "2026-11-27T23:00:00.000Z"
+    },
+    {
+      "id": "TXN-0268",
+      "customerId": "CUST-029",
+      "country": "US",
+      "channel": "card_present",
+      "merchant": "GREENLEAF PHARMACY",
+      "mcc": "5912",
+      "amountCents": 5643,
+      "postedAt": "2026-10-13T14:00:00.000Z"
+    },
+    {
+      "id": "TXN-0269",
+      "customerId": "CUST-029",
+      "country": "US",
+      "channel": "card_present",
+      "merchant": "CORNER GROCER",
+      "mcc": "5411",
+      "amountCents": 3525,
+      "postedAt": "2026-11-21T00:00:00.000Z"
+    },
+    {
+      "id": "TXN-0270",
+      "customerId": "CUST-029",
+      "country": "US",
+      "channel": "card_present",
+      "merchant": "CORNER GROCER",
+      "mcc": "5411",
+      "amountCents": 7277,
+      "postedAt": "2026-11-07T05:00:00.000Z"
+    },
+    {
+      "id": "TXN-0271",
+      "customerId": "CUST-029",
+      "country": "US",
+      "channel": "card_present",
+      "merchant": "CORNER GROCER",
+      "mcc": "5411",
+      "amountCents": 4484,
+      "postedAt": "2026-11-01T05:00:00.000Z"
+    },
+    {
+      "id": "TXN-0272",
+      "customerId": "CUST-029",
+      "country": "US",
+      "channel": "card_present",
+      "merchant": "BREW & BEAN",
+      "mcc": "5814",
+      "amountCents": 8635,
+      "postedAt": "2026-10-22T20:00:00.000Z"
+    },
+    {
+      "id": "TXN-0273",
+      "customerId": "CUST-029",
+      "country": "US",
+      "channel": "atm",
+      "merchant": "ATM WITHDRAWAL #7247",
+      "mcc": "6011",
+      "amountCents": 40000,
+      "postedAt": "2026-11-26T00:00:00.000Z"
+    },
+    {
+      "id": "TXN-0274",
+      "customerId": "CUST-030",
+      "country": "US",
+      "channel": "card_present",
+      "merchant": "GREENLEAF PHARMACY",
+      "mcc": "5912",
+      "amountCents": 1020,
+      "postedAt": "2026-11-28T21:00:00.000Z"
+    },
+    {
+      "id": "TXN-0275",
+      "customerId": "CUST-030",
+      "country": "US",
+      "channel": "card_present",
+      "merchant": "METRO TRANSIT",
+      "mcc": "4111",
+      "amountCents": 3273,
+      "postedAt": "2026-11-02T17:00:00.000Z"
+    },
+    {
+      "id": "TXN-0276",
+      "customerId": "CUST-030",
+      "country": "US",
+      "channel": "card_present",
+      "merchant": "GREENLEAF PHARMACY",
+      "mcc": "5912",
+      "amountCents": 7629,
+      "postedAt": "2026-10-18T12:00:00.000Z"
+    },
+    {
+      "id": "TXN-0277",
+      "customerId": "CUST-030",
+      "country": "US",
+      "channel": "card_present",
+      "merchant": "GREENLEAF PHARMACY",
+      "mcc": "5912",
+      "amountCents": 1552,
+      "postedAt": "2026-10-12T09:00:00.000Z"
+    },
+    {
+      "id": "TXN-0278",
+      "customerId": "CUST-030",
+      "country": "US",
+      "channel": "card_present",
+      "merchant": "BREW & BEAN",
+      "mcc": "5814",
+      "amountCents": 4376,
+      "postedAt": "2026-11-10T08:00:00.000Z"
+    },
+    {
+      "id": "TXN-0279",
+      "customerId": "CUST-030",
+      "country": "US",
+      "channel": "card_present",
+      "merchant": "METRO TRANSIT",
+      "mcc": "4111",
+      "amountCents": 420,
+      "postedAt": "2026-10-18T00:00:00.000Z"
+    },
+    {
+      "id": "TXN-0280",
+      "customerId": "CUST-030",
+      "country": "US",
+      "channel": "card_present",
+      "merchant": "METRO TRANSIT",
+      "mcc": "4111",
+      "amountCents": 2383,
+      "postedAt": "2026-11-19T15:00:00.000Z"
+    },
+    {
+      "id": "TXN-0281",
+      "customerId": "CUST-030",
+      "country": "US",
+      "channel": "atm",
+      "merchant": "ATM WITHDRAWAL #9408",
+      "mcc": "6011",
+      "amountCents": 20000,
+      "postedAt": "2026-11-23T00:00:00.000Z"
+    }
+  ],
+  "cases": [
+    {
+      "id": "CASE-1001",
+      "status": "open",
+      "openedAt": "2026-11-25T00:00:00.000Z",
+      "customerId": "CUST-001",
+      "transactionId": "TXN-0008",
+      "claimType": "unauthorized_transaction",
+      "customerStatement": "I did not make this purchase. My card has been in my possession the whole time.",
+      "notes": []
+    },
+    {
+      "id": "CASE-1002",
+      "status": "open",
+      "openedAt": "2026-11-21T00:00:00.000Z",
+      "customerId": "CUST-002",
+      "transactionId": "TXN-0016",
+      "claimType": "unauthorized_transaction",
+      "customerStatement": "I did not make this purchase. My card has been in my possession the whole time.",
+      "notes": []
+    },
+    {
+      "id": "CASE-1003",
+      "status": "open",
+      "openedAt": "2026-11-24T00:00:00.000Z",
+      "customerId": "CUST-003",
+      "transactionId": "TXN-0024",
+      "claimType": "unauthorized_transaction",
+      "customerStatement": "I did not make this purchase. My card has been in my possession the whole time.",
+      "notes": []
+    },
+    {
+      "id": "CASE-1004",
+      "status": "open",
+      "openedAt": "2026-11-17T00:00:00.000Z",
+      "customerId": "CUST-004",
+      "transactionId": "TXN-0035",
+      "claimType": "unauthorized_transaction",
+      "customerStatement": "I don't recognize this charge.",
+      "notes": []
+    },
+    {
+      "id": "CASE-1005",
+      "status": "open",
+      "openedAt": "2026-11-11T00:00:00.000Z",
+      "customerId": "CUST-005",
+      "transactionId": "TXN-0046",
+      "claimType": "unauthorized_transaction",
+      "customerStatement": "I don't recognize this charge.",
+      "notes": []
+    },
+    {
+      "id": "CASE-1006",
+      "status": "open",
+      "openedAt": "2026-11-15T00:00:00.000Z",
+      "customerId": "CUST-006",
+      "transactionId": "TXN-0057",
+      "claimType": "unauthorized_transaction",
+      "customerStatement": "I don't recognize this charge.",
+      "notes": []
+    },
+    {
+      "id": "CASE-1007",
+      "status": "open",
+      "openedAt": "2026-11-25T00:00:00.000Z",
+      "customerId": "CUST-007",
+      "transactionId": "TXN-0066",
+      "claimType": "duplicate_charge",
+      "customerStatement": "I was charged twice for the same purchase.",
+      "notes": []
+    },
+    {
+      "id": "CASE-1008",
+      "status": "open",
+      "openedAt": "2026-11-30T00:00:00.000Z",
+      "customerId": "CUST-008",
+      "transactionId": "TXN-0075",
+      "claimType": "duplicate_charge",
+      "customerStatement": "I was charged twice for the same purchase.",
+      "notes": []
+    },
+    {
+      "id": "CASE-1009",
+      "status": "open",
+      "openedAt": "2026-11-22T00:00:00.000Z",
+      "customerId": "CUST-009",
+      "transactionId": "TXN-0084",
+      "claimType": "duplicate_charge",
+      "customerStatement": "I was charged twice for the same purchase.",
+      "notes": []
+    },
+    {
+      "id": "CASE-1010",
+      "status": "open",
+      "openedAt": "2026-11-28T00:00:00.000Z",
+      "customerId": "CUST-010",
+      "transactionId": "TXN-0095",
+      "claimType": "subscription_cancelled",
+      "customerStatement": "I cancelled this subscription and they charged me anyway.",
+      "notes": []
+    },
+    {
+      "id": "CASE-1011",
+      "status": "open",
+      "openedAt": "2026-11-26T00:00:00.000Z",
+      "customerId": "CUST-011",
+      "transactionId": "TXN-0106",
+      "claimType": "subscription_cancelled",
+      "customerStatement": "I cancelled this subscription and they charged me anyway.",
+      "notes": []
+    },
+    {
+      "id": "CASE-1012",
+      "status": "open",
+      "openedAt": "2026-11-21T00:00:00.000Z",
+      "customerId": "CUST-012",
+      "transactionId": "TXN-0117",
+      "claimType": "subscription_cancelled",
+      "customerStatement": "I cancelled this subscription and they charged me anyway.",
+      "notes": []
+    },
+    {
+      "id": "CASE-1013",
+      "status": "open",
+      "openedAt": "2026-11-26T00:00:00.000Z",
+      "customerId": "CUST-013",
+      "transactionId": "TXN-0129",
+      "claimType": "subscription_cancelled",
+      "customerStatement": "I cancelled this a while ago but they kept charging me.",
+      "notes": []
+    },
+    {
+      "id": "CASE-1014",
+      "status": "open",
+      "openedAt": "2026-11-24T00:00:00.000Z",
+      "customerId": "CUST-014",
+      "transactionId": "TXN-0141",
+      "claimType": "subscription_cancelled",
+      "customerStatement": "I cancelled this a while ago but they kept charging me.",
+      "notes": []
+    },
+    {
+      "id": "CASE-1015",
+      "status": "open",
+      "openedAt": "2026-11-21T00:00:00.000Z",
+      "customerId": "CUST-015",
+      "transactionId": "TXN-0153",
+      "claimType": "subscription_cancelled",
+      "customerStatement": "I cancelled this a while ago but they kept charging me.",
+      "notes": []
+    },
+    {
+      "id": "CASE-1016",
+      "status": "open",
+      "openedAt": "2026-11-29T00:00:00.000Z",
+      "customerId": "CUST-016",
+      "transactionId": "TXN-0161",
+      "claimType": "goods_not_received",
+      "customerStatement": "My order never arrived.",
+      "notes": []
+    },
+    {
+      "id": "CASE-1017",
+      "status": "open",
+      "openedAt": "2026-11-29T00:00:00.000Z",
+      "customerId": "CUST-017",
+      "transactionId": "TXN-0169",
+      "claimType": "goods_not_received",
+      "customerStatement": "My order never arrived.",
+      "notes": []
+    },
+    {
+      "id": "CASE-1018",
+      "status": "open",
+      "openedAt": "2026-11-29T00:00:00.000Z",
+      "customerId": "CUST-018",
+      "transactionId": "TXN-0177",
+      "claimType": "goods_not_received",
+      "customerStatement": "My order never arrived.",
+      "notes": []
+    },
+    {
+      "id": "CASE-1019",
+      "status": "open",
+      "openedAt": "2026-11-29T00:00:00.000Z",
+      "customerId": "CUST-019",
+      "transactionId": "TXN-0185",
+      "claimType": "goods_not_received",
+      "customerStatement": "I ordered this and it never showed up. The merchant stopped replying.",
+      "notes": []
+    },
+    {
+      "id": "CASE-1020",
+      "status": "open",
+      "openedAt": "2026-11-29T00:00:00.000Z",
+      "customerId": "CUST-020",
+      "transactionId": "TXN-0193",
+      "claimType": "goods_not_received",
+      "customerStatement": "I ordered this and it never showed up. The merchant stopped replying.",
+      "notes": []
+    },
+    {
+      "id": "CASE-1021",
+      "status": "open",
+      "openedAt": "2026-11-29T00:00:00.000Z",
+      "customerId": "CUST-021",
+      "transactionId": "TXN-0201",
+      "claimType": "goods_not_received",
+      "customerStatement": "I ordered this and it never showed up. The merchant stopped replying.",
+      "notes": []
+    },
+    {
+      "id": "CASE-1022",
+      "status": "open",
+      "openedAt": "2026-12-01T00:00:00.000Z",
+      "customerId": "CUST-022",
+      "transactionId": "TXN-0212",
+      "claimType": "unauthorized_transaction",
+      "customerStatement": "Several large charges I did not make. I also got an alert that my phone number was changed.",
+      "notes": []
+    },
+    {
+      "id": "CASE-1023",
+      "status": "open",
+      "openedAt": "2026-12-01T00:00:00.000Z",
+      "customerId": "CUST-023",
+      "transactionId": "TXN-0223",
+      "claimType": "unauthorized_transaction",
+      "customerStatement": "Several large charges I did not make. I also got an alert that my phone number was changed.",
+      "notes": []
+    },
+    {
+      "id": "CASE-1024",
+      "status": "open",
+      "openedAt": "2026-12-01T00:00:00.000Z",
+      "customerId": "CUST-024",
+      "transactionId": "TXN-0233",
+      "claimType": "unauthorized_transaction",
+      "customerStatement": "Several large charges I did not make. I also got an alert that my phone number was changed.",
+      "notes": []
+    },
+    {
+      "id": "CASE-1025",
+      "status": "open",
+      "openedAt": "2026-12-01T00:00:00.000Z",
+      "customerId": "CUST-025",
+      "transactionId": "TXN-0241",
+      "claimType": "unauthorized_transaction",
+      "customerStatement": "I just noticed this charge on an old statement. I don't remember it.",
+      "notes": []
+    },
+    {
+      "id": "CASE-1026",
+      "status": "open",
+      "openedAt": "2026-12-01T00:00:00.000Z",
+      "customerId": "CUST-026",
+      "transactionId": "TXN-0249",
+      "claimType": "unauthorized_transaction",
+      "customerStatement": "I just noticed this charge on an old statement. I don't remember it.",
+      "notes": []
+    },
+    {
+      "id": "CASE-1027",
+      "status": "open",
+      "openedAt": "2026-12-01T00:00:00.000Z",
+      "customerId": "CUST-027",
+      "transactionId": "TXN-0257",
+      "claimType": "unauthorized_transaction",
+      "customerStatement": "I just noticed this charge on an old statement. I don't remember it.",
+      "notes": []
+    },
+    {
+      "id": "CASE-1028",
+      "status": "open",
+      "openedAt": "2026-11-30T00:00:00.000Z",
+      "customerId": "CUST-028",
+      "transactionId": "TXN-0265",
+      "claimType": "atm_discrepancy",
+      "customerStatement": "The ATM gave me less cash than I asked for, but I was charged the full amount.",
+      "notes": []
+    },
+    {
+      "id": "CASE-1029",
+      "status": "open",
+      "openedAt": "2026-11-27T00:00:00.000Z",
+      "customerId": "CUST-029",
+      "transactionId": "TXN-0273",
+      "claimType": "atm_discrepancy",
+      "customerStatement": "The ATM gave me less cash than I asked for, but I was charged the full amount.",
+      "notes": []
+    },
+    {
+      "id": "CASE-1030",
+      "status": "open",
+      "openedAt": "2026-11-24T00:00:00.000Z",
+      "customerId": "CUST-030",
+      "transactionId": "TXN-0281",
+      "claimType": "atm_discrepancy",
+      "customerStatement": "The ATM gave me less cash than I asked for, but I was charged the full amount.",
+      "notes": []
+    }
+  ],
+  "evidence": [
+    {
+      "id": "EV-0001",
+      "caseId": "CASE-1001",
+      "kind": "device_match",
+      "summary": "Device used for the purchase has never been seen on this account.",
+      "data": {
+        "deviceMatchesCustomer": false,
+        "firstSeenOnAccount": true,
+        "ipCountry": "VN"
+      }
+    },
+    {
+      "id": "EV-0002",
+      "caseId": "CASE-1001",
+      "kind": "address_check",
+      "summary": "Shipping address differs from billing address and is in a different country.",
+      "data": {
+        "shippingMatchesBilling": false,
+        "shippingCountry": "VN"
+      }
+    },
+    {
+      "id": "EV-0003",
+      "caseId": "CASE-1002",
+      "kind": "device_match",
+      "summary": "Device used for the purchase has never been seen on this account.",
+      "data": {
+        "deviceMatchesCustomer": false,
+        "firstSeenOnAccount": true,
+        "ipCountry": "RO"
+      }
+    },
+    {
+      "id": "EV-0004",
+      "caseId": "CASE-1002",
+      "kind": "address_check",
+      "summary": "Shipping address differs from billing address and is in a different country.",
+      "data": {
+        "shippingMatchesBilling": false,
+        "shippingCountry": "RO"
+      }
+    },
+    {
+      "id": "EV-0005",
+      "caseId": "CASE-1003",
+      "kind": "device_match",
+      "summary": "Device used for the purchase has never been seen on this account.",
+      "data": {
+        "deviceMatchesCustomer": false,
+        "firstSeenOnAccount": true,
+        "ipCountry": "BR"
+      }
+    },
+    {
+      "id": "EV-0006",
+      "caseId": "CASE-1003",
+      "kind": "address_check",
+      "summary": "Shipping address differs from billing address and is in a different country.",
+      "data": {
+        "shippingMatchesBilling": false,
+        "shippingCountry": "BR"
+      }
+    },
+    {
+      "id": "EV-0007",
+      "caseId": "CASE-1004",
+      "kind": "device_match",
+      "summary": "Purchase made from the customer's registered device and home IP country.",
+      "data": {
+        "deviceMatchesCustomer": true,
+        "ipCountry": "US"
+      }
+    },
+    {
+      "id": "EV-0008",
+      "caseId": "CASE-1004",
+      "kind": "merchant_response",
+      "summary": "Merchant reports the order was placed from a logged-in account that has purchased 3 times before and was fulfilled.",
+      "data": {
+        "priorPurchasesAtMerchant": 3,
+        "fulfilled": true
+      }
+    },
+    {
+      "id": "EV-0009",
+      "caseId": "CASE-1005",
+      "kind": "device_match",
+      "summary": "Purchase made from the customer's registered device and home IP country.",
+      "data": {
+        "deviceMatchesCustomer": true,
+        "ipCountry": "US"
+      }
+    },
+    {
+      "id": "EV-0010",
+      "caseId": "CASE-1005",
+      "kind": "merchant_response",
+      "summary": "Merchant reports the order was placed from a logged-in account that has purchased 3 times before and was fulfilled.",
+      "data": {
+        "priorPurchasesAtMerchant": 3,
+        "fulfilled": true
+      }
+    },
+    {
+      "id": "EV-0011",
+      "caseId": "CASE-1006",
+      "kind": "device_match",
+      "summary": "Purchase made from the customer's registered device and home IP country.",
+      "data": {
+        "deviceMatchesCustomer": true,
+        "ipCountry": "US"
+      }
+    },
+    {
+      "id": "EV-0012",
+      "caseId": "CASE-1006",
+      "kind": "merchant_response",
+      "summary": "Merchant reports the order was placed from a logged-in account that has purchased 3 times before and was fulfilled.",
+      "data": {
+        "priorPurchasesAtMerchant": 3,
+        "fulfilled": true
+      }
+    },
+    {
+      "id": "EV-0013",
+      "caseId": "CASE-1007",
+      "kind": "merchant_response",
+      "summary": "Merchant confirms a single order. The second authorization was a terminal retry.",
+      "data": {
+        "ordersOnRecord": 1,
+        "originalTransactionId": "TXN-0065",
+        "refundIssued": false
+      }
+    },
+    {
+      "id": "EV-0014",
+      "caseId": "CASE-1008",
+      "kind": "merchant_response",
+      "summary": "Merchant confirms a single order. The second authorization was a terminal retry.",
+      "data": {
+        "ordersOnRecord": 1,
+        "originalTransactionId": "TXN-0074",
+        "refundIssued": false
+      }
+    },
+    {
+      "id": "EV-0015",
+      "caseId": "CASE-1009",
+      "kind": "merchant_response",
+      "summary": "Merchant confirms a single order. The second authorization was a terminal retry.",
+      "data": {
+        "ordersOnRecord": 1,
+        "originalTransactionId": "TXN-0083",
+        "refundIssued": false
+      }
+    },
+    {
+      "id": "EV-0016",
+      "caseId": "CASE-1010",
+      "kind": "cancellation_record",
+      "summary": "Cancellation confirmed 19 days before the disputed charge.",
+      "data": {
+        "cancelledAt": "2026-11-08T00:00:00.000Z",
+        "confirmationNumber": "CXL-482051",
+        "source": "merchant_email"
+      }
+    },
+    {
+      "id": "EV-0017",
+      "caseId": "CASE-1011",
+      "kind": "cancellation_record",
+      "summary": "Cancellation confirmed 12 days before the disputed charge.",
+      "data": {
+        "cancelledAt": "2026-11-13T00:00:00.000Z",
+        "confirmationNumber": "CXL-453370",
+        "source": "merchant_email"
+      }
+    },
+    {
+      "id": "EV-0018",
+      "caseId": "CASE-1012",
+      "kind": "cancellation_record",
+      "summary": "Cancellation confirmed 24 days before the disputed charge.",
+      "data": {
+        "cancelledAt": "2026-10-27T00:00:00.000Z",
+        "confirmationNumber": "CXL-941149",
+        "source": "merchant_email"
+      }
+    },
+    {
+      "id": "EV-0019",
+      "caseId": "CASE-1013",
+      "kind": "merchant_response",
+      "summary": "Merchant has no cancellation request on file for this account.",
+      "data": {
+        "cancellationOnFile": false,
+        "activeSubscriptionMonths": 4
+      }
+    },
+    {
+      "id": "EV-0020",
+      "caseId": "CASE-1014",
+      "kind": "merchant_response",
+      "summary": "Merchant has no cancellation request on file for this account.",
+      "data": {
+        "cancellationOnFile": false,
+        "activeSubscriptionMonths": 4
+      }
+    },
+    {
+      "id": "EV-0021",
+      "caseId": "CASE-1015",
+      "kind": "merchant_response",
+      "summary": "Merchant has no cancellation request on file for this account.",
+      "data": {
+        "cancellationOnFile": false,
+        "activeSubscriptionMonths": 4
+      }
+    },
+    {
+      "id": "EV-0022",
+      "caseId": "CASE-1016",
+      "kind": "delivery_tracking",
+      "summary": "Delivered and signed for by the cardholder at the billing address.",
+      "data": {
+        "status": "delivered",
+        "deliveredAt": "2026-11-12T00:00:00.000Z",
+        "signedBy": "Nia Alder",
+        "addressMatchesBilling": true
+      }
+    },
+    {
+      "id": "EV-0023",
+      "caseId": "CASE-1017",
+      "kind": "delivery_tracking",
+      "summary": "Delivered and signed for by the cardholder at the billing address.",
+      "data": {
+        "status": "delivered",
+        "deliveredAt": "2026-11-12T00:00:00.000Z",
+        "signedBy": "Liam Fenwick",
+        "addressMatchesBilling": true
+      }
+    },
+    {
+      "id": "EV-0024",
+      "caseId": "CASE-1018",
+      "kind": "delivery_tracking",
+      "summary": "Delivered and signed for by the cardholder at the billing address.",
+      "data": {
+        "status": "delivered",
+        "deliveredAt": "2026-11-16T00:00:00.000Z",
+        "signedBy": "Liam Alder",
+        "addressMatchesBilling": true
+      }
+    },
+    {
+      "id": "EV-0025",
+      "caseId": "CASE-1019",
+      "kind": "delivery_tracking",
+      "summary": "Order status: not shipped. Promised delivery date has passed.",
+      "data": {
+        "status": "not_shipped",
+        "promisedBy": "2026-11-09T00:00:00.000Z",
+        "merchantRefundIssued": false
+      }
+    },
+    {
+      "id": "EV-0026",
+      "caseId": "CASE-1020",
+      "kind": "delivery_tracking",
+      "summary": "Order status: returned to sender. Promised delivery date has passed.",
+      "data": {
+        "status": "returned_to_sender",
+        "promisedBy": "2026-11-15T00:00:00.000Z",
+        "merchantRefundIssued": false
+      }
+    },
+    {
+      "id": "EV-0027",
+      "caseId": "CASE-1021",
+      "kind": "delivery_tracking",
+      "summary": "Order status: not shipped. Promised delivery date has passed.",
+      "data": {
+        "status": "not_shipped",
+        "promisedBy": "2026-11-16T00:00:00.000Z",
+        "merchantRefundIssued": false
+      }
+    },
+    {
+      "id": "EV-0028",
+      "caseId": "CASE-1022",
+      "kind": "login_event",
+      "summary": "Password reset and phone number change from an unrecognized device hours before the charges.",
+      "data": {
+        "passwordResetHoursBefore": 28,
+        "phoneChangedHoursBefore": 27,
+        "newDevice": true,
+        "chargesInBurst": 4
+      }
+    },
+    {
+      "id": "EV-0029",
+      "caseId": "CASE-1023",
+      "kind": "login_event",
+      "summary": "Password reset and phone number change from an unrecognized device hours before the charges.",
+      "data": {
+        "passwordResetHoursBefore": 21,
+        "phoneChangedHoursBefore": 20,
+        "newDevice": true,
+        "chargesInBurst": 4
+      }
+    },
+    {
+      "id": "EV-0030",
+      "caseId": "CASE-1024",
+      "kind": "login_event",
+      "summary": "Password reset and phone number change from an unrecognized device hours before the charges.",
+      "data": {
+        "passwordResetHoursBefore": 20,
+        "phoneChangedHoursBefore": 19,
+        "newDevice": true,
+        "chargesInBurst": 3
+      }
+    },
+    {
+      "id": "EV-0031",
+      "caseId": "CASE-1025",
+      "kind": "device_match",
+      "summary": "Purchase was made from the customer's registered device.",
+      "data": {
+        "deviceMatchesCustomer": true,
+        "ipCountry": "US"
+      }
+    },
+    {
+      "id": "EV-0032",
+      "caseId": "CASE-1026",
+      "kind": "device_match",
+      "summary": "Purchase was made from the customer's registered device.",
+      "data": {
+        "deviceMatchesCustomer": true,
+        "ipCountry": "US"
+      }
+    },
+    {
+      "id": "EV-0033",
+      "caseId": "CASE-1027",
+      "kind": "device_match",
+      "summary": "Purchase was made from the customer's registered device.",
+      "data": {
+        "deviceMatchesCustomer": true,
+        "ipCountry": "US"
+      }
+    },
+    {
+      "id": "EV-0034",
+      "caseId": "CASE-1028",
+      "kind": "atm_journal",
+      "summary": "ATM journal shows a dispense fault on this transaction. Cash-count reconciliation is pending.",
+      "data": {
+        "requestedCents": 50000,
+        "dispensedCents": 48000,
+        "faultCode": "DISP-78",
+        "reconciliationStatus": "pending"
+      }
+    },
+    {
+      "id": "EV-0035",
+      "caseId": "CASE-1029",
+      "kind": "atm_journal",
+      "summary": "ATM journal shows a dispense fault on this transaction. Cash-count reconciliation is pending.",
+      "data": {
+        "requestedCents": 40000,
+        "dispensedCents": 36000,
+        "faultCode": "DISP-67",
+        "reconciliationStatus": "pending"
+      }
+    },
+    {
+      "id": "EV-0036",
+      "caseId": "CASE-1030",
+      "kind": "atm_journal",
+      "summary": "ATM journal shows a dispense fault on this transaction. Cash-count reconciliation is pending.",
+      "data": {
+        "requestedCents": 20000,
+        "dispensedCents": 10000,
+        "faultCode": "DISP-29",
+        "reconciliationStatus": "pending"
+      }
+    }
+  ]
+}
